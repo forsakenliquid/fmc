@@ -1,0 +1,1145 @@
+# This script was written by Xqedii and sharing is not allowed!
+# You can change and edit everything in this file if you want
+
+# Here you can easily translate everything in setup
+
+# /reloadconfig
+
+on load:
+# --------[ OneBlock ]--------
+
+	set {Config::OneBlock::MaxGenLevel} to 250     # Maximum generator level util Rebirth (Higher number = Easier to Level Up) | The number should be divisible by MaxPhaseBlock |
+	set {Config::OneBlock::MaxPhaseBlock} to 10500 # Make sure it's the same number as in BentoBox (19500_goto_0.yml)
+	set {Config::Main::BiomeBlock::*} to 0 and 750 and 1500 and 2250 and 3000 and 3750 and 4500 and 5250 and 6000 and 6750 and 7500 and 8250 and 9000 and 10500
+	set {Config::Main::BiomeName::*} to "Plains", "Underground", "Winter", "Ocean", "Jungle", "Swamp", "Dungeon", "Desert", "Nether", "Plenty", "Desolation", "Deep Dark", "The End"
+
+	send " &6• &aReloaded &6OneBlock Settings" to {ReloadPlayer}
+	
+	set {Config::Global::BedrockSupport} to "." # The Symbol that begins the player's nickname Bedrock
+	wait 2 tick
+
+# --------[ Main Config ]--------
+
+	set {Config::Main::Motd1} to        "            &b&k!&r &c&k!&r &e&k!&r %formatted gradient("&lOneblock Setup", ("fcf932", "fffd59"))% &7[1.21.8] &e&k!&r &c&k!&r &b&k!&r"
+	set {Config::Main::Motd2} to        "       %formatted gradient("ᴏɴᴇʙʟᴏᴄᴋ sᴇᴛᴜᴘ ᴄʀᴇᴀᴛᴇᴅ ᴡɪᴛʜ ᴘᴀssɪᴏɴ!", ("49fc84", "70d9ab"))% &c❤"
+
+	set {Config::BossbarStats::Enabled} to true # Statistics at the very top of the screen
+	
+	set {Config::Main::AnimationBlocks} to 15 # Do you experience lag during the island creation animation? Change it to a smaller number!
+
+	set {Config::Main::DiscordTitle} to "             &3&l▪ &8&m     &r %formatted gradient("&lDiscord", ("fcfc2a", "fc8721"))% &8&m     &3&l ▪"
+	set {Config::Main::DiscordMess1} to "     &7Join our amazing &bDiscord&7 and stay up"
+	set {Config::Main::DiscordMess2} to "      &7be up to date with the latest news!"
+	set {Config::Main::DiscordLink} to "   &7Click here &ahttps://dc.example.com &7to join!"
+
+	set {Config::Main::VoteTitle} to "                &3&l▪ &8&m     &r %formatted gradient("&lVotes", ("fcfc2a", "fc8721"))% &8&m     &3&l ▪"
+	set {Config::Main::VoteMess1} to "        &7Vote for our &bServer&7 every day and"
+	set {Config::Main::VoteMess2} to "           &7receive amazing prizes like keys!"
+	set {Config::Main::VoteLink} to "    &7Click here &ahttps://vote.example.com &7to vote!"
+	
+	set {Config::Main::StoreTitle} to "               &3&l▪ &8&m     &r %formatted gradient("&lStore", ("fcfc2a", "fc8721"))% &8&m     &3&l ▪"
+	set {Config::Main::StoreMess1} to "       &7Purchase a rank to receive &dexclusive&7"
+	set {Config::Main::StoreMess2} to "           &7extras and support our server!"
+	set {Config::Main::StoreLink} to "   &7Click here &ahttps://store.example.com &7to buy!"
+
+	set {Config::Main::FirstMessTitle} to "           &3&l▪ &8&m     &r %formatted gradient("&lWelcome to OneBlock", ("fcfc2a", "fc8721"))% &8&m     &3&l ▪"
+	set {Config::Main::FirstMess1} to "         &7Your amazing &bAdventure &7will begin soon..."
+	set {Config::Main::FirstMess2} to "              &7Tutorial will start in 10 seconds!"
+	set {Config::Main::FirstMess3} to "                   &3We wish you a nice game!"
+
+	set {Config::Main::GenlevelCash} to 100 # How much money will be added when you reach a new level
+	set {Config::Main::GenlevelTokens} to 10 # How much tokens will be added when you reach a new level
+	set {Config::Main::GenLevelTitle} to "            &3&l▪ &8&m     &r %formatted gradient("&lGenerator", ("5dc7fc", "6bb0ff"))% &8&m     &3&l ▪"
+	set {Config::Main::GenLevelMess1} to "    &7Your island has reached the next level!"
+	set {Config::Main::GenLevelMess2} to "                 &7The new level is &b{LEVEL}"
+	set {Config::Main::GenLevelMess3} to "               &e%{Config::Main::GenlevelCash}%$ &7Money Received!"
+	set {Config::Main::GenLevelMess4} to "                <##8bc8fa>%{Config::Main::GenlevelTokens}% &7Tokens Received!"
+
+	set {Config::Main::GenRebirthCash} to 10000 # How much money will be added when you reach a new rebirth
+	set {Config::Main::GenRebirthTokens} to 100 # How much tokens will be added when you reach a new level
+	set {Config::Main::GenRebirthTitle} to "            &3&l▪ &8&m     &r %formatted gradient("&lGenerator", ("5dc7fc", "6bb0ff"))% &8&m     &3&l ▪"
+	set {Config::Main::GenRebirthMess1} to "  &7Your island has reached the next rebirth!"
+	set {Config::Main::GenRebirthMess2} to "               &7The new rebirth is &b{REBIRTH}"
+	set {Config::Main::GenRebirthMess3} to "            &e%{Config::Main::GenRebirthCash}%$ &7Money Received!"
+	set {Config::Main::GenRebirthMess4} to "                <##8bc8fa>%{Config::Main::GenRebirthTokens}% &7Tokens Received!"
+
+	set {Config::Main::GenBiomeCash} to 500 # How much money will be added when you reach a new biome
+	set {Config::Main::GenBiomeTitle} to "            &3&l▪ &8&m     &r %formatted gradient("&lGenerator", ("5dc7fc", "6bb0ff"))% &8&m     &3&l ▪"
+	set {Config::Main::GenBiomeMess1} to "    &7Your island has reached the next biome!"
+	set {Config::Main::GenBiomeMess2} to "           &7The new biome is &b{BIOME}"
+	set {Config::Main::GenBiomeMess3} to "               &e%{Config::Main::GenBiomeCash}%$ &7Money Received!"
+	set {Config::Main::GenBiomeScreenTitle::*} to "<##FCA805>&l{BIOME}", "&aNew biome unlocked!"
+	set {Config::Main::GenBiomeFirstBiome::*} to "<##FCA805>&lAdventure Started!", "&aWe wish you a nice game!"
+	wait 2 tick
+
+	set {Config::Main::BiomeInfoTitle} to "            &3&l▪ &8&m     &r %formatted gradient("&lBiome", ("5dc7fc", "6bb0ff"))% &8&m     &3&l ▪"
+	set {Config::Main::GenBiomeInfoMess1} to "    &7Next island biome in &b{BLOCKS} &7blocks!"
+	set {Config::Main::GenBiomeInfoMess2} to "        &7The next biome is &b{BIOME}"
+	set {Config::Main::GenBiomeInfoMess3} to "     {PROGRESSBAR}"
+
+	set {Config::Main::LevelInfoTitle} to "            &3&l▪ &8&m     &r %formatted gradient("&lLevel", ("5dc7fc", "6bb0ff"))% &8&m     &3&l ▪"
+	set {Config::Main::LevelInfoMess1} to "         &7Level &b{LEVEL} &7completed in &b{PERCENT}&7!"
+	set {Config::Main::LevelInfoMess2} to "     {PROGRESSBAR}"
+	
+	set {Config::Main::GenRebirthBossBar} to "&6★ &bIsland has reached &6&l{LEVEL} &bRebirth! &6★"
+	set {Config::Main::GenBiomeBossBar} to "&6★ &eYour island reached &6&l{BIOME} &eBiome! &6★"
+	set {Config::Main::GenLevelBossBar} to "&6★ &eGenerator upgraded to &6&l{LEVEL} &eLevel! &6★"
+	
+	set {Config::Main::ChatClear} to false # Clear chat on join?
+
+	set {Config::Main::Permission} to "You do not have access to this command!"
+	set {Config::Main::NoIsland} to "You don't have island!"
+	set {Config::Main::Success} to "&aSuccess!"
+	set {Config::Main::NotEnough} to "&cYou don't have enough Money!"
+	set {Config::Main::EnterPlayer} to "&cEnter player Nickname!"
+	set {Config::Main::PlayerOffline} to "&cThis player is Offline!"
+	
+	set {Config::Main::Enabled} to "&aEnabled"
+	set {Config::Main::Disabled} to "&cDisabled"
+
+	set {Config::Main::ToggleOn} to "&aEnabled!"
+	set {Config::Main::ToggleOff} to "&cDisabled!"
+	
+	set {Config::Main::WelcomeMess} to true   # Message when player with rank join server
+	set {Config::Main::JoinMessage} to "&b>&c>&e> {RANK} &f{NICK} &6joined the server! &e<&c<&b<"
+	
+	set {Config::Main::DailyChest} to "&6&lDAILY CHEST | &aReceived Daily Chest!"
+	set {Config::Main::DailyReward} to "&6&lDAILY | &6{PLAYER} &aClaimed reward for &6&lDay {DAY}&a! &7(/daily)"
+	set {Config::Main::DailyReward::Title::*} to "&6&lDAY {DAY}", "&aReward received!"
+
+	set {Config::Main::SpawnTeleport} to "&aTeleported to spawn!"
+	set {Config::Main::Emotes} to formatted gradient("&lEMOTES ON CHAT", ("fcfc2a", "fc8721"))
+	
+	wait 2 tick
+
+	set {Config::Main::IconGUIName::Default} to "&f"
+	set {Config::Main::IconGUIName::Bedrock} to "&8Icons"
+	set {Config::Main::IconGUIIcons::*} to "⚡", "⛏", "❤", "⭐", "☄", "⌛", "⌚", "✎", "⚔", "☠", "🔥", "🗡", "🏹", "🪓", "🔱", "🎣", "🧪", "🛡", "✂", "🍖", "🔔"
+	set {Config::Main::IconGUICost} to 100000
+	set {Config::Main::IconGUIBuyLore} to "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʙᴜʏ!"
+	set {Config::Main::IconGUISelected} to "&eᴄᴜʀʀᴇɴᴛʟʏ sᴇʟᴇᴄᴛᴇᴅ!"
+	set {Config::Main::IconGUIIconItem} to name tag
+	set {Config::Main::IconGUIItemName} to "&7Prefix: &e{ICON}"
+	set {Config::Main::IconGUILore::*} to "", "&3Aғᴛᴇʀ ᴘᴜʀᴄʜᴀsɪɴɢ, ᴀ &6{ICON}", "&3ᴡɪʟʟ ᴀᴘᴘᴇᴀʀ ɪɴ ғʀᴏɴᴛ", "&3ᴏғ ʏᴏᴜʀ ɴɪᴄᴋɴᴀᴍᴇ", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>%{Config::Main::IconGUICost}% Money", ""
+	set {Config::Main::IconGUIPrefixName} to "Prefix Color"
+	set {Config::Main::IconGUIPrefixLore::*} to "", "&3ᴡᴀɴᴛ ᴀ ᴅɪғғᴇʀᴇɴᴛ ᴄᴏʟᴏʀ", "&3ғᴏʀ ʏᴏᴜʀ ᴘʀᴇғɪx?", "", " <##1ef91e>☽ &fᴄᴏʟᴏʀ: {COLOR}", "", " <##92f900>☄ &fᴄᴏsᴛ: <##92f900>Free", "", "&cʏᴏᴜ ᴍᴜsᴛ ʜᴀᴠᴇ ᴘʀᴇғɪx", "&cᴛᴏ ᴄʜᴀɴɢᴇ ᴄᴏʟᴏʀ", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ sᴇʟᴇᴄᴛ!"
+	set {Config::Main::IconGUIPrefixReset} to gold nugget with custom model data 7000 named "&cReset" with lore "", "&7Reset your prefix and selected", "&7color to default.", "", "&eClick here to reset!"
+
+	set {Config::Main::ClanTagGUIName::Default} to "&f"
+	set {Config::Main::ClanTagGUIName::Bedrock} to "&8Clan Colors"
+	set {Config::Main::ClanTagColorValue} to 100000
+	set {Config::Main::ClanTagRainbowValue} to 250000
+	set {Config::Main::ClanTagRedColor} to red banner named "&c&l&nTAG Color" with lore "", "&3ᴡᴀɴᴛ ᴀ ᴅɪғғᴇʀᴇɴᴛ ᴄᴏʟᴏʀ", "&3ғᴏʀ ʏᴏᴜʀ ᴄʟᴀɴ ᴛᴀɢ?", "", " <##fcf932>✎ &fᴄᴏʟᴏʀ: &cRed", "", " <##fcf932>☄ &fᴄᴏsᴛ: <##fcf932>%{Config::Main::ClanTagColorValue}% Money", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʙᴜʏ!"
+	set {Config::Main::ClanTagOrangeColor} to orange banner named "&6&l&nTAG Color" with lore "", "&3ᴡᴀɴᴛ ᴀ ᴅɪғғᴇʀᴇɴᴛ ᴄᴏʟᴏʀ", "&3ғᴏʀ ʏᴏᴜʀ ᴄʟᴀɴ ᴛᴀɢ?", "", " <##fcf932>✎ &fᴄᴏʟᴏʀ: &6Orange", "", " <##fcf932>☄ &fᴄᴏsᴛ: <##fcf932>%{Config::Main::ClanTagColorValue}% Money", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʙᴜʏ!"
+	set {Config::Main::ClanTagLimeColor} to lime banner named "&a&l&nTAG Color" with lore "", "&3ᴡᴀɴᴛ ᴀ ᴅɪғғᴇʀᴇɴᴛ ᴄᴏʟᴏʀ", "&3ғᴏʀ ʏᴏᴜʀ ᴄʟᴀɴ ᴛᴀɢ?", "", " <##fcf932>✎ &fᴄᴏʟᴏʀ: &aLime", "", " <##fcf932>☄ &fᴄᴏsᴛ: <##fcf932>%{Config::Main::ClanTagColorValue}% Money", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʙᴜʏ!"
+	set {Config::Main::ClanTagYellowColor} to yellow banner named "&e&l&nTAG Color" with lore "", "&3ᴡᴀɴᴛ ᴀ ᴅɪғғᴇʀᴇɴᴛ ᴄᴏʟᴏʀ", "&3ғᴏʀ ʏᴏᴜʀ ᴄʟᴀɴ ᴛᴀɢ?", "", " <##fcf932>✎ &fᴄᴏʟᴏʀ: &eYellow", "", " <##fcf932>☄ &fᴄᴏsᴛ: <##fcf932>%{Config::Main::ClanTagColorValue}% Money", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʙᴜʏ!"
+	set {Config::Main::ClanTagMagentaColor} to magenta banner named "&d&l&nTAG Color" with lore "", "&3ᴡᴀɴᴛ ᴀ ᴅɪғғᴇʀᴇɴᴛ ᴄᴏʟᴏʀ", "&3ғᴏʀ ʏᴏᴜʀ ᴄʟᴀɴ ᴛᴀɢ?", "", " <##fcf932>✎ &fᴄᴏʟᴏʀ: &dMagenta", "", " <##fcf932>☄ &fᴄᴏsᴛ: <##fcf932>%{Config::Main::ClanTagColorValue}% Money", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʙᴜʏ!"
+	set {Config::Main::ClanTagBlueColor} to blue banner named "&9&l&nTAG Color" with lore "", "&3ᴡᴀɴᴛ ᴀ ᴅɪғғᴇʀᴇɴᴛ ᴄᴏʟᴏʀ", "&3ғᴏʀ ʏᴏᴜʀ ᴄʟᴀɴ ᴛᴀɢ?", "", " <##fcf932>✎ &fᴄᴏʟᴏʀ: &9Blue", "", " <##fcf932>☄ &fᴄᴏsᴛ: <##fcf932>%{Config::Main::ClanTagColorValue}% Money", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʙᴜʏ!"
+	set {Config::Main::ClanTagCyanColor} to cyan banner named "&3&l&nTAG Color" with lore "", "&3ᴡᴀɴᴛ ᴀ ᴅɪғғᴇʀᴇɴᴛ ᴄᴏʟᴏʀ", "&3ғᴏʀ ʏᴏᴜʀ ᴄʟᴀɴ ᴛᴀɢ?", "", " <##fcf932>✎ &fᴄᴏʟᴏʀ: &3Cyan", "", " <##fcf932>☄ &fᴄᴏsᴛ: <##fcf932>%{Config::Main::ClanTagColorValue}% Money", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʙᴜʏ!"
+	set {Config::Main::ClanTagRainbowColor} to white banner named rainbow("&l&nTAG Color") with lore "", "&3ᴡᴀɴᴛ ᴀ ᴅɪғғᴇʀᴇɴᴛ ᴄᴏʟᴏʀ", "&3ғᴏʀ ʏᴏᴜʀ ᴄʟᴀɴ ᴛᴀɢ?", "", " <##fcf932>✎ &fᴄᴏʟᴏʀ: %rainbow("Rainbow")%", "", " <##fcf932>☄ &fᴄᴏsᴛ: <##fcf932>%{Config::Main::ClanTagRainbowValue}% Money", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʙᴜʏ!"
+
+	set {Config::Main::HelpMenuGUIName::Default} to "&f"
+	set {Config::Main::HelpMenuGUIName::Bedrock} to "&8Help"
+	set {Config::Main::HelpMenuCommands} to bookshelf named "<##f6f330>Commands" with lore "", " &3- &a/level &3- &7Shows your island Level", " &3- &a/biome &3- &7Shows current island Biome", " &3- &a/auctions &3- &7Menu with player auctions", " &3- &a/island &3- &7Opens the island panel", " &3- &a/upgrades &3- &7Opens island Upgrades panel", " &3- &a/clan &3- &7Information about clans", " &3- &a/home &3- &7Opens the menu with homes"
+	set {Config::Main::HelpMenuHowToEarn} to book named "<##f6f330>How to earn" with lore "", "&7In &eOneBlock &7mode, to earn money", "&7you must collect &dItems&7 from your", "&7Generator on island as well as improve", "&7your &aTools &7and buy upgrades.", "", "&3Find your best way to make", "&3money and rise to the top!"
+	set {Config::Main::HelpMenuUpgrades} to hopper named "<##f6f330>Upgrades" with lore "", "&7Here you can improve your island", "&7like size or maximum amount of members!", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴜᴘɢʀᴀᴅᴇ!"
+	set {Config::Main::HelpMenuGenerator} to hay block named "<##f6f330>Generator" with lore "", "&7Your island generator is the most", "&7important thing. After mining it, a random block", "&7will appear depeding on the biome!", "", "&3The higher the generator level,", "&3the better blocks it generates!", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ sʜᴏᴡ!"
+	set {Config::Main::HelpMenuWarps} to campfire named "<##f6f330>Warps" with lore "", "&7With warps you can move around", "&7the server much faster than", "&7by simply walking!", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ!"
+	set {Config::Main::HelpMenuShop} to gold ingot named "<##f6f330>Shop" with lore "", "&7In this store you can buy", "&7basic items or blocks to build", "&7and decorate your island!", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ sʜᴏᴡ!"
+	set {Config::Main::HelpMenuRanks} to golden helmet named "<##f6f330>Ranks" with lore "", "&7In this store you can purchase", "&7anks that will give you additional", "&7permissions, such as various", "&7commands or cosmetics", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ sʜᴏᴡ!"
+	set {Config::Main::HelpMenuChatColor} to item frame named "<##f6f330>Chat Color" with lore "", "&7You can change your nickname", "&7color or the color of the", "&7entire message at any time", "&7by purchasing a color!", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʙᴜʏ!"
+	set {Config::Main::HelpMenuKits} to iron axe named "<##f6f330>Kits" with lore "", "&7Receive server kits tailored", "&7to your rank to start and", "&7continue playing on the server!", "", "&3Each rank has its own unique", "&3set with different items!", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴄʟᴀɪᴍ!"
+	set {Config::Main::HelpMenuDaily} to chest minecart named "<##f6f330>Daily Reward" with lore "", "&7Get free Keys rewards every", "&7day, open crates and get", "&7amazing items for free!", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴄʟᴀɪᴍ!"
+	set {Config::Main::HelpMenuChatPrefix} to name tag named "<##f6f330>Chat Prefix" with lore "", "&7Purchase the color and prefix", "&7that will be displayed before", "&7your nickname in the chat!", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʙᴜʏ!"
+	set {Config::Main::HelpMenuIsland} to oak sapling named "<##f6f330>Island" with lore "", "&7Open the island panel where", "&7you will find many settings that", "&7will allow you to manage it faster!", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴏᴘᴇɴ!"
+	wait 2 tick
+
+	set {Config::Main::WarpGUIName::Default} to "&f"
+	set {Config::Main::WarpGUIName::Bedrock} to "&8Warps"
+	set {Config::Main::WarpCrates}      to orange shulker box named "<##90f600>Crates" with lore "", "&7ᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ɢᴏ ᴛᴏ", "&7ᴛʜᴇ ᴄʀᴀᴛᴇs ᴡᴀʀᴘ", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ, ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ!"
+	set {Config::Main::WarpSpawn}       to sunflower named "<##90f600>Spawn" with lore "", "&7ᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ɢᴏ ᴛᴏ", "&7ᴛʜᴇ sᴘᴀᴡɴ ᴡᴀʀᴘ", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ, ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ!"
+	set {Config::Main::WarpDungeons}    to golden sword named "<##90f600>Dungeons" with lore "", "&7ᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ɢᴏ ᴛᴏ", "&7ᴛʜᴇ ᴅᴜɴɢᴇᴏɴs ᴡᴀʀᴘ", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ, ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ!"
+	set {Config::Main::WarpLeaderboard} to gold ingot named "<##90f600>Leaderboard" with lore "", "&7ᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ɢᴏ ᴛᴏ", "&7ᴛʜᴇ ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ ᴡᴀʀᴘ", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ, ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ!"
+	set {Config::Main::WarpMysteryBox}  to ender chest named "<##90f600>Mystery Box" with lore "", "&7ᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ɢᴏ ᴛᴏ", "&7ᴛʜᴇ ᴍʏsᴛᴇʀʏ ʙᴏx ᴡᴀʀᴘ", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ, ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ!"
+	set {Config::Main::WarpIsland}      to campfire named "<##90f600>Island" with lore "", "&7ᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ɢᴏ ᴛᴏ", "&7ᴛʜᴇ ɪsʟᴀɴᴅ ᴡᴀʀᴘ", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ, ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ!"
+	set {Config::Main::WarpUpgrades}    to end portal frame named "<##90f600>Upgrades" with lore "", "&7ᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ɢᴏ ᴛᴏ", "&7ᴛʜᴇ ᴜᴘɢʀᴀᴅᴇs ᴡᴀʀᴘ", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ, ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ!"
+	set {Config::Main::WarpAFKArea}     to dragon breath named "<##90f600>AFK Area" with lore "", "&7ᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ɢᴏ ᴛᴏ", "&7ᴛʜᴇ ᴀғᴋ ᴀʀᴇᴀ ᴡᴀʀᴘ", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ, ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ!"
+
+	set {Config::Main::RanksGUIName::Default} to "&f"
+	set {Config::Main::RanksGUIName::Bedrock} to "&8Ranks"
+	set {Config::Main::RanksGUIGoldName} to "&f"
+	set {Config::Main::RanksGUIGoldDesc::*} to "", "&7ʏᴏᴜ ᴄᴀɴ ʙᴜʏ ʀᴀɴᴋ", "&7ᴏɴ ᴏᴜʀ ᴡᴇʙsɪᴛᴇ!", "", " <##efc422>🔥 &fʀᴀɴᴋ ғᴇᴀᴛᴜʀᴇs:", "  <##84e001>• &eWelcome Message", "  <##84e001>• &eExtra chat colors", "  <##84e001>• &eEmotes in chat", "  <##84e001>• &eDaily Chest", "  <##84e001>• &eRank Kit", "  <##84e001>• &eAccess to Sit and Lay", "  <##84e001>• &eAccess to &6/heal", "  <##84e001>• &eAccess to &6/feed", "  <##84e001>• &eAccess to &6/ec", "  <##84e001>• &eAccess to &6/wb", "  <##84e001>• &eAuction Limit &68", "", " <##fcf932>⭐ &fʀᴀɴᴋ ᴘʀᴇғɪx:", "  <##84e001>• &f &f{PLAYER} &6&l> &fHello!", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴘᴜʀᴄʜᴀsᴇ!"
+	set {Config::Main::RanksGUIDiamondName} to "&f"
+	set {Config::Main::RanksGUIDiamondDesc::*} to "", "&7ʏᴏᴜ ᴄᴀɴ ʙᴜʏ ʀᴀɴᴋ", "&7ᴏɴ ᴏᴜʀ ᴡᴇʙsɪᴛᴇ!", "", " <##efc422>🔥 &fʀᴀɴᴋ ғᴇᴀᴛᴜʀᴇs:", "  <##84e001>• &eWelcome Message", "  <##84e001>• &eExtra chat colors", "  <##84e001>• &eEmotes in chat", "  <##84e001>• &eDaily Chest", "  <##84e001>• &eRank Kit", "  <##84e001>• &eFlying on spawn", "  <##84e001>• &eAccess to Sit and Lay", "  <##84e001>• &eAccess to &6/repair", "  <##84e001>• &eAccess to &6/heal", "  <##84e001>• &eAccess to &6/feed", "  <##84e001>• &eAccess to &6/ec", "  <##84e001>• &eAccess to &6/wb", "  <##84e001>• &eAuction Limit &611", "", " <##fcf932>⭐ &fʀᴀɴᴋ ᴘʀᴇғɪx:", "  <##84e001>• &f &f{PLAYER} &b&l> &fHello!", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴘᴜʀᴄʜᴀsᴇ!"
+	set {Config::Main::RanksGUIEmeraldName} to "&f"
+	set {Config::Main::RanksGUIEmeraldDesc::*} to "", "&7ʏᴏᴜ ᴄᴀɴ ʙᴜʏ ʀᴀɴᴋ", "&7ᴏɴ ᴏᴜʀ ᴡᴇʙsɪᴛᴇ!", "", " <##efc422>🔥 &fʀᴀɴᴋ ғᴇᴀᴛᴜʀᴇs:", "  <##84e001>• &eWelcome Message", "  <##84e001>• &eExtra chat colors", "  <##84e001>• &eEmotes in chat", "  <##84e001>• &eDaily Chest", "  <##84e001>• &eRank Kit", "  <##84e001>• &eFlying on spawn", "  <##84e001>• &eAccess to Sit and Lay", "  <##84e001>• &eAccess to &6/repair", "  <##84e001>• &eAccess to &6/heal", "  <##84e001>• &eAccess to &6/feed", "  <##84e001>• &eAccess to &6/ec", "  <##84e001>• &eAccess to &6/wb", "  <##84e001>• &eAuction Limit &613", "", " <##fcf932>⭐ &fʀᴀɴᴋ ᴘʀᴇғɪx:", "  <##84e001>• &f &f{PLAYER} &a&l> &fHello!", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴘᴜʀᴄʜᴀsᴇ!"
+	set {Config::Main::RanksGUINetheriteName} to "&f"
+	set {Config::Main::RanksGUINetheriteDesc::*} to "", "&7ʏᴏᴜ ᴄᴀɴ ʙᴜʏ ʀᴀɴᴋ", "&7ᴏɴ ᴏᴜʀ ᴡᴇʙsɪᴛᴇ!", "", " <##efc422>🔥 &fʀᴀɴᴋ ғᴇᴀᴛᴜʀᴇs:", "  <##84e001>• &eWelcome Message", "  <##84e001>• &eExtra chat colors", "  <##84e001>• &eEmotes in chat", "  <##84e001>• &eDaily Chest", "  <##84e001>• &eRank Kit", "  <##84e001>• &eFlying on spawn", "  <##84e001>• &eAccess to Sit and Lay", "  <##84e001>• &eAccess to &6/repair", "  <##84e001>• &eAccess to &6/heal", "  <##84e001>• &eAccess to &6/feed", "  <##84e001>• &eAccess to &6/ec", "  <##84e001>• &eAccess to &6/wb", "  <##84e001>• &eAccess to &6/glow", "  <##84e001>• &eAuction Limit &615", "", " <##fcf932>⭐ &fʀᴀɴᴋ ᴘʀᴇғɪx:", "  <##84e001>• &f &f{PLAYER} &d&l> &fHello!", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴘᴜʀᴄʜᴀsᴇ!"
+
+	set {Config::Main::DungeonsGUIName::Default} to "&f"
+	set {Config::Main::DungeonsGUIName::Bedrock} to "&8Dungeons"
+	set {Config::Main::DungeonsGUIHelp1} to bone named formatted gradient("&lMONSTERS", ("f9a600", "f8f04b")) with lore "", "&7Monsters will appear on each wave", "&7and their number and &apower&7 will", "&7depend on the &dwave level&7.", "", "&7Each mob has a &6reward&7 that", "&7drops after being killed.", "", "&7If you get &ckilled&7, you will go to the", "&7beginning of the dungeons and you", "&7&6&nwon't lose&7 anything, so don't worry &3:)"
+	set {Config::Main::DungeonsGUIHelp2} to name tag named formatted gradient("&lDOORS", ("f9a600", "f8f04b")) with lore "", "&7The doors can be &aopened&7 after", "&7completing several &6waves&7 in each room.", "", "&7The &6last door&7 that leads to the", "&cboss&7 can only be opened once", "&7all &aother doors&7 have been opened.", "", "&7To open the door, just &e&nright-click&7 on it!"
+	set {Config::Main::DungeonsGUIHelp3} to bell named formatted gradient("&lREWARDS", ("f9a600", "f8f04b")) with lore "", "&7Each mob you kill gives you a", "&7random &dreward&7. The more health a", "&7mob has, the &6better&7 the reward.", "", "&7After killing the &cboss&7, everyone who", "&7participated in the dungeons will", "&7receive a amazing &areward&7."
+	set {Config::Main::DungeonsGUIHelp4} to chest minecart named formatted gradient("&lCHESTS", ("f9a600", "f8f04b")) with lore "", "&7You can find &echests&7 throughout", "&7the &cdungeon&7 that will give", "&7you a amazing tool!", "", "&7Chests &ausually&7 give netherite tools", "&7but there is also a chance", "&7for an &6Special Item&7!"
+	set {Config::Main::DungeonsGUIHelp5} to campfire named formatted gradient("&lWAVES", ("f9a600", "f8f04b")) with lore "", "&7Each &eroom&7 has several waves.", "&7Each round gets &charder&7 and", "&7some even have &6new monsters&7!", "", "&7The further the &eround&7, the more", "&chealth&7 and better &eequipment&7", "&7the &amonsters&7 will have."
+
+	set {Config::Main::ReportGUIName::Default} to "&f"
+	set {Config::Main::ReportGUIName::Bedrock} to "&8Report"
+	set {Config::Main::ReportItem1} to iron sword named "<##90f600>Disallowed Modifications" with lore  "", "&7Report &a{PLAYER} &7if he uses", "&7disallowed modifications like", "&7(cheats, scripts)", "", "&cᴜɴᴊᴜsᴛɪғɪᴇᴅ ʀᴇᴘᴏʀᴛɪɴɢ ᴏғ ᴘᴇᴏᴘʟᴇ", "&cᴡɪʟʟ ʀᴇsᴜʟᴛ ɪɴ ᴀ ʙᴀɴ!", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʀᴇᴘᴏʀᴛ!"
+	set {Config::Main::ReportItem2} to anvil named "<##90f600>Spamming" with lore "", "&7Report &a{PLAYER} &7if he sends", "&7Spam messages like", "&7(A, a, A, a...)", "", "&cᴜɴᴊᴜsᴛɪғɪᴇᴅ ʀᴇᴘᴏʀᴛɪɴɢ ᴏғ ᴘᴇᴏᴘʟᴇ", "&cᴡɪʟʟ ʀᴇsᴜʟᴛ ɪɴ ᴀ ʙᴀɴ!", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʀᴇᴘᴏʀᴛ!"
+	set {Config::Main::ReportItem3} to shield named "<##90f600>Flooding" with lore "", "&7Report &a{PLAYER} &7if he sends", "&7Flood messages like", "&7(AAaaaAa...)", "", "&cᴜɴᴊᴜsᴛɪғɪᴇᴅ ʀᴇᴘᴏʀᴛɪɴɢ ᴏғ ᴘᴇᴏᴘʟᴇ", "&cᴡɪʟʟ ʀᴇsᴜʟᴛ ɪɴ ᴀ ʙᴀɴ!", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʀᴇᴘᴏʀᴛ!"
+	set {Config::Main::ReportItem4} to dark oak door named "<##90f600>Advertising" with lore "", "&7Report &a{PLAYER} &7if he sends", "&7social media advertising", "&7(YouTube, Twitch...)", "", "&cᴜɴᴊᴜsᴛɪғɪᴇᴅ ʀᴇᴘᴏʀᴛɪɴɢ ᴏғ ᴘᴇᴏᴘʟᴇ", "&cᴡɪʟʟ ʀᴇsᴜʟᴛ ɪɴ ᴀ ʙᴀɴ!", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʀᴇᴘᴏʀᴛ!"
+	set {Config::Main::ReportItem5} to minecart with hopper named "<##90f600>Exploiting bugs" with lore "", "&7Report &a{PLAYER} &7if he uses", "&7server bugs like", "&7(copying items...)", "", "&cᴜɴᴊᴜsᴛɪғɪᴇᴅ ʀᴇᴘᴏʀᴛɪɴɢ ᴏғ ᴘᴇᴏᴘʟᴇ", "&cᴡɪʟʟ ʀᴇsᴜʟᴛ ɪɴ ᴀ ʙᴀɴ!", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʀᴇᴘᴏʀᴛ!"
+
+	wait 2 tick
+
+	set {Config::Main::HomeGUIName::Default} to "&f"
+	set {Config::Main::HomeGUIName::Bedrock} to "&8Homes"
+	set {Config::Main::HomeGUIItem} to sunflower named "<##f9f631>Home &l{NAME}" with lore "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##1ef61e>★ &fᴏᴡɴᴇʀ: <##1ef61e>{OWNER}", " <##16f73b>⛏ &fᴡᴏʀʟᴅ: <##16f73b>{WORLD}", "", "&7ɪғ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ ʜᴏᴍᴇ,", "&7ʏᴏᴜ ᴄᴀɴ ᴅᴏ ɪᴛ ᴇᴀsɪʟʏ ʙʏ ᴊᴜsᴛ", "&7ᴄʟɪᴄᴋɪɴɢ ᴏɴ ᴛʜɪs ɪᴛᴇᴍ!", "", "&eʟᴇғᴛ ᴄʟɪᴄᴋ ᴛᴏ ᴛᴇʟᴇᴘᴏʀᴛ!", "&bʀɪɢʜᴛ ᴄʟɪᴄᴋ ᴛᴏ ᴅᴇʟᴇᴛᴇ!"
+	set {Config::Main::HomeGUINoHomes} to barrier named "&cYou dont have homes!" with lore "", "&7ɪғ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴄʀᴇᴀᴛᴇ ʜᴏᴍᴇ", "&7ʏᴏᴜ ʜᴀᴠᴇ ᴛᴏ ᴛʏᴘᴇ ᴄᴏᴍᴍᴀɴᴅ", "", "&fᴄᴏᴍᴍᴀɴᴅs:", " <##1ef91e>◆ &fᴄʀᴇᴀᴛᴇ ʜᴏᴍᴇ: <##1ef91e>/sethome [name]", "", "&eʀᴇᴍᴇᴍʙᴇʀ ᴛᴏ ᴄʜᴏᴏsᴇ ᴀ ɢᴏᴏᴅ ᴀʀᴇᴀ!"
+
+	set {Config::Main::UpgradeGUIName::Default} to "&f"
+	set {Config::Main::UpgradeGUIName::Bedrock} to "&8Upgrades"
+	set {Config::Main::UpgradeMaxed} to "&cReached maximum level!"
+	set {Config::Main::UpgradeCost1} to 50000
+	set {Config::Main::UpgradeCost2} to 75000
+	set {Config::Main::UpgradeCost3} to 100000
+	set {Config::Main::UpgradeCost4} to 75000
+	set {Config::Main::UpgradeCost5} to 25000
+	set {Config::Main::UpgradeMultiplier} to 1 # Larger number = Higher costs
+	set {Config::Main::UpgradeInfo1} to "&eᴛʜᴇ ɪsʟand sɪᴢᴇ ɪs ɴᴏᴡ &6&l{SIZE}x{SIZE}&e!"
+	set {Config::Main::UpgradeInfo2} to "&eᴛʜᴇ ᴍᴇᴍʙᴇʀs ʟɪᴍɪᴛ ɪs ɴᴏᴡ &6&l{LIMIT}&e!"
+	set {Config::Main::UpgradeInfo3} to "&eᴛʜᴇ sᴘᴀᴡɴᴇʀ ʟɪᴍɪᴛ ɪs ɴᴏᴡ &6&l{LIMIT}&e!"
+	set {Config::Main::UpgradeInfo4} to "&eᴛʜᴇ ʜᴏᴘᴘᴇʀ ʟɪᴍɪᴛ ɪs ɴᴏᴡ &6&l{LIMIT}&e!"
+	set {Config::Main::UpgradeInfo5} to "&eʏᴏᴜʀ ɪsʟand ᴡɪʟʟ ʙᴇ ᴅɪsᴘʟᴀʏᴇᴅ ᴏɴ <##84e001>ᴡᴀʀᴘ ʟɪsᴛ&e!"
+	set {Config::Main::UpgradeInfo5Upgrade} to "&eUpgraded &6&lWarp List&e position to level &6&l{LEVEL}&e!"
+	set {Config::Main::UpgradeInfoWarp1} to "&7ʏᴏᴜ ᴡɪʟʟ ʙᴇ ᴏɴ ᴛʜᴇ <##84e001>ᴡᴀʀᴘ ʟɪsᴛ"
+	set {Config::Main::UpgradeInfoWarp2} to "ɴᴏᴛ ᴏɴ ᴛʜᴇ ʟɪsᴛ"
+	set {Config::Main::UpgradeInfoWarp3} to "&7ʏᴏᴜʀ ɪsʟand ᴘᴏsɪᴛɪᴏɴ ᴡɪʟʟ ʙᴇ ʜɪɢʜᴇʀ!"
+	set {Config::Main::UpgradeInfo5NotList} to "Not on the list"
+	set {Config::Main::UpgradeInfo5Priority} to "Priority {LEVEL}"
+	set {Config::Main::UpgradeLore1} to "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴜᴘɢʀᴀᴅᴇ!"
+	set {Config::Main::UpgradeLore2} to "&aʀᴇᴀᴄʜᴇᴅ ᴍᴀxɪᴍᴜᴍ ʟᴇᴠᴇʟ!"
+	set {Config::Main::CostWhenMaxed} to "ɴᴏɴᴇ"
+	set {Config::Main::UpgradeNewUpgradeInfo} to 6 # Lore line of new upgrade info
+	set {Config::Main::UpgradeItem1} to barrier named "&6sɪᴢᴇ ᴜᴘɢʀᴀᴅᴇ" with lore "&7ɪɴᴄʀᴇᴀsᴇs ᴛʜᴇ sɪᴢᴇ ᴏғ ʏᴏᴜʀ ɪsʟand", "", " <##84e001>⌛ &fᴄᴜʀʀᴇɴᴛ: <##84e001>{CURRENT}", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>{COST}$", "", "{BOTTOM}"
+	set {Config::Main::UpgradeItem2} to bell named "&6ᴍᴇᴍʙᴇʀs ᴜᴘɢʀᴀᴅᴇ" with lore "&7ɪɴᴄʀᴇᴀsᴇs ᴛʜᴇ ᴍᴇᴍʙᴇʀ ʟɪᴍɪᴛ ᴏɴ ᴛʜᴇ ɪsʟand", "", " <##84e001>⌛ &fᴄᴜʀʀᴇɴᴛ: <##84e001>{CURRENT}", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>{COST}$", "", "{BOTTOM}"
+	set {Config::Main::UpgradeItem3} to spawner named "&6sᴘᴀᴡɴᴇʀ ᴜᴘɢʀᴀᴅᴇ" with lore "&7ɪɴᴄʀᴇᴀsᴇs ᴛʜᴇ sᴘᴀᴡɴᴇʀ ʟɪᴍɪᴛ ᴏɴ ᴛʜᴇ ɪsʟand", "", " <##84e001>⌛ &fᴄᴜʀʀᴇɴᴛ: <##84e001>{CURRENT}", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>{COST}$", "", "{BOTTOM}"
+	set {Config::Main::UpgradeItem4} to hopper named "&6ʜᴏᴘᴘᴇʀ ᴜᴘɢʀᴀᴅᴇ" with lore "&7ɪɴᴄʀᴇᴀsᴇs ᴛʜᴇ ʜᴏᴘᴘᴇʀ ʟɪᴍɪᴛ ᴏɴ ᴛʜᴇ ɪsʟand", "", " <##84e001>⌛ &fᴄᴜʀʀᴇɴᴛ: <##84e001>{CURRENT}", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>{COST}$", "", "{BOTTOM}"
+	set {Config::Main::UpgradeItem5} to zombie head named "&6ᴡᴀʀᴘs ᴜᴘɢʀᴀᴅᴇ" with lore "&7ᴀᴅᴅs ʏᴏᴜʀ ɪsʟand ᴛᴏ ᴛʜᴇ ᴡᴀʀᴘ ʟɪsᴛ", "", " <##84e001>⌛ &fᴄᴜʀʀᴇɴᴛ: <##84e001>{CURRENT}", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>{COST}$", "", "{BOTTOM}"
+
+	set {Config::Main::WarplistGUIName::Default} to "&f"
+	set {Config::Main::WarplistGUIName::Bedrock} to "&8Warp List"
+	set {Config::Main::LikeIsland} to "&aYou liked &6&l{PLAYER}&a island!"
+	set {Config::Main::LikeInfo} to "&aPlayer &6&l{PLAYER}&a liked your island!"
+	set {Config::Main::disLikeIsland} to "&cYou disliked &l{PLAYER}&r&c island!"
+	set {Config::Main::CannotLike} to "&cYou can't like your island!"
+	set {Config::Main::Close} to gold nugget with custom model data 7000 named "&cClose"
+
+	set {Config::Main::KitsGUIName::Default} to "&f"
+	set {Config::Main::KitsGUIName::Bedrock} to "&8Kits"
+	set {Config::Main::KitsGoldRequired} to "&cᴀᴠᴀɪʟᴀʙʟᴇ ғʀᴏᴍ ɢᴏʟᴅ ʀᴀɴᴋ"
+	set {Config::Main::KitsDiamondRequired} to "&cᴀᴠᴀɪʟᴀʙʟᴇ ғʀᴏᴍ ᴅɪᴀᴍᴏɴᴅ ʀᴀɴᴋ"
+	set {Config::Main::KitsEmeraldRequired} to "&cᴀᴠᴀɪʟᴀʙʟᴇ ғʀᴏᴍ ᴇᴍᴇʀᴀʟᴅ ʀᴀɴᴋ"
+	set {Config::Main::KitsNetheriteRequired} to "&cᴀᴠᴀɪʟᴀʙʟᴇ ғʀᴏᴍ ɴᴇᴛʜᴇʀɪᴛᴇ ʀᴀɴᴋ"
+	set {Config::Main::KitsClaim} to "&aᴄʟɪᴄᴋ ʜᴇʀᴇ, ᴛᴏ ᴄʟᴀɪᴍ!"
+	set {Config::Main::KitsKeysItem} to tripwire hook with enchantment glint named "<##f9f631>&lKeys &r<##f9f631>Kit" with lore "", "&7ᴏɴʟʏ ᴅɪᴀᴍᴏɴᴅ ʀᴀɴᴋ", "&7ᴄᴀɴ ᴄʟᴀɪᴍ ᴛʜɪs ᴋɪᴛ", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##f99b1c>⌚ &fᴀᴠᴀɪʟᴀʙʟᴇ ɪɴ: <##f99b1c>{COOLDOWN}", "", "&8ᴛʜɪs ᴋɪᴛ ᴄᴀɴ ʙᴇ ᴄᴏʟʟᴇᴄᴛᴇᴅ", "&8ᴇᴠᴇʀʏ 24 ʜᴏᴜʀs.", "", "{BOTTOM}"
+	set {Config::Main::KitsDefaultItem} to leather helmet named "<##f9f631>&lDefault &r<##f9f631>Kit" with lore "", "&7ᴀɴʏ ᴘʟᴀʏᴇʀ ᴄᴀɴ", "&7ᴄᴀɴ ᴄʟᴀɪᴍ ᴛʜɪs ᴋɪᴛ", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##f99b1c>⌚ &fᴀᴠᴀɪʟᴀʙʟᴇ ɪɴ: <##f99b1c>{COOLDOWN}", "", "&8ᴛʜɪs ᴋɪᴛ ᴄᴀɴ ʙᴇ ᴄᴏʟʟᴇᴄᴛᴇᴅ", "&8ᴇᴠᴇʀʏ 6 ʜᴏᴜʀs.", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ, ᴛᴏ ᴄʟᴀɪᴍ!"
+	set {Config::Main::KitsGoldItem} to golden helmet named "<##f9f631>&lGold &r<##f9f631>Kit" with lore "", "&7ᴏɴʟʏ ɢᴏʟᴅ ʀᴀɴᴋ", "&7ᴄᴀɴ ᴄʟᴀɪᴍ ᴛʜɪs ᴋɪᴛ", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##f99b1c>⌚ &fᴀᴠᴀɪʟᴀʙʟᴇ ɪɴ: <##f99b1c>{COOLDOWN}", "", "&8ᴛʜɪs ᴋɪᴛ ᴄᴀɴ ʙᴇ ᴄᴏʟʟᴇᴄᴛᴇᴅ", "&8ᴇᴠᴇʀʏ 24 ʜᴏᴜʀs.", "", "{BOTTOM}"
+	set {Config::Main::KitsDiamondItem} to iron helmet named "<##f9f631>&lDiamond &r<##f9f631>Kit" with lore "", "&7ᴏɴʟʏ ᴅɪᴀᴍᴏɴᴅ ʀᴀɴᴋ", "&7ᴄᴀɴ ᴄʟᴀɪᴍ ᴛʜɪs ᴋɪᴛ", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##f99b1c>⌚ &fᴀᴠᴀɪʟᴀʙʟᴇ ɪɴ: <##f99b1c>{COOLDOWN}", "", "&8ᴛʜɪs ᴋɪᴛ ᴄᴀɴ ʙᴇ ᴄᴏʟʟᴇᴄᴛᴇᴅ", "&8ᴇᴠᴇʀʏ 24 ʜᴏᴜʀs.", "", "{BOTTOM}"
+	set {Config::Main::KitsEmeraldItem} to diamond helmet named "<##f9f631>&lEmerald &r<##f9f631>Kit" with lore "", "&7ᴏɴʟʏ ᴇᴍᴇʀᴀʟᴅ ʀᴀɴᴋ", "&7ᴄᴀɴ ᴄʟᴀɪᴍ ᴛʜɪs ᴋɪᴛ", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##f99b1c>⌚ &fᴀᴠᴀɪʟᴀʙʟᴇ ɪɴ: <##f99b1c>{COOLDOWN}", "", "&8ᴛʜɪs ᴋɪᴛ ᴄᴀɴ ʙᴇ ᴄᴏʟʟᴇᴄᴛᴇᴅ", "&8ᴇᴠᴇʀʏ 24 ʜᴏᴜʀs.", "", "{BOTTOM}"
+	set {Config::Main::KitsNetheriteItem} to netherite helmet named "<##f9f631>&lNetherite &r<##f9f631>Kit" with lore "", "&7ᴏɴʟʏ ɴᴇᴛʜᴇʀɪᴛᴇ ʀᴀɴᴋ", "&7ᴄᴀɴ ᴄʟᴀɪᴍ ᴛʜɪs ᴋɪᴛ", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##f99b1c>⌚ &fᴀᴠᴀɪʟᴀʙʟᴇ ɪɴ: <##f99b1c>{COOLDOWN}", "", "&8ᴛʜɪs ᴋɪᴛ ᴄᴀɴ ʙᴇ ᴄᴏʟʟᴇᴄᴛᴇᴅ", "&8ᴇᴠᴇʀʏ 24 ʜᴏᴜʀs.", "", "{BOTTOM}"
+	set {Config::Main::KitsFoodItem} to honey bottle named "<##f9f631>&lFood &r<##f9f631>Kit" with lore "", "&7ᴀɴʏ ᴘʟᴀʏᴇʀ ᴄᴀɴ", "&7ᴄᴀɴ ᴄʟᴀɪᴍ ᴛʜɪs ᴋɪᴛ", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##f99b1c>⌚ &fᴀᴠᴀɪʟᴀʙʟᴇ ɪɴ: <##f99b1c>{COOLDOWN}", "", "&8ᴛʜɪs ᴋɪᴛ ᴄᴀɴ ʙᴇ ᴄᴏʟʟᴇᴄᴛᴇᴅ", "&8ᴇᴠᴇʀʏ 6 ʜᴏᴜʀs.", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ, ᴛᴏ ᴄʟᴀɪᴍ!"
+	wait 2 tick
+
+	set {Config::Main::TopGUIName::Default} to "&f"
+	set {Config::Main::TopGUIName::Bedrock} to "&8Top"
+	set {Config::Main::TopGUI1} to sunflower named "<##ede21a>&lᴍᴏɴᴇʏ ɪɴ ᴘᴏᴄᴋᴇᴛ" with lore "&7ᴛᴏᴘ 10 ᴘᴇᴏᴘʟᴇ ᴡɪᴛʜ ᴛʜᴇ ᴍᴏsᴛ ᴍᴏɴᴇʏ"
+	set {Config::Main::TopGUI2} to golden pickaxe named "<##1fde4c>&lʙʀᴏᴋᴇɴ ʙʟᴏᴄᴋs" with lore "&7ᴛᴏᴘ 10 ᴘᴇᴏᴘʟᴇ ᴡɪᴛʜ ᴛʜᴇ ᴍᴏsᴛ ʙʀᴏᴋᴇɴ ʙʟᴏᴄᴋs"
+	set {Config::Main::TopGUI3} to clock named "<##e351e8>&lᴛɪᴍᴇ sᴘᴇɴᴛ" with lore "&7ᴛᴏᴘ 10 ᴘᴇᴏᴘʟᴇ ᴡɪᴛʜ ᴛʜᴇ ᴍᴏsᴛ ᴛɪᴍᴇ"
+	set {Config::Main::TopGUI4} to bone named "<##f24949>&lᴍᴏʙs ᴋɪʟʟᴇᴅ" with lore "&7ᴛᴏᴘ 10 ᴘᴇᴏᴘʟᴇ ᴡɪᴛʜ ᴛʜᴇ ᴍᴏsᴛ ᴋɪʟʟᴇᴅ ᴍᴏʙs"
+	set {Config::Main::TopGUI5} to paper named "<##6375ff>&lᴍᴏɴᴇʏ ɪɴ ʙᴀɴᴋ" with lore "&7ᴛᴏᴘ 10 ᴘᴇᴏᴘʟᴇ ᴡɪᴛʜ ᴛʜᴇ ᴍᴏsᴛ ᴍᴏɴᴇʏ ɪɴ ʙᴀɴᴋ"
+	set {Config::Main::TopGUI6} to experience bottle named "<##e6e325>&lɪsʟᴀɴᴅ ʟᴇᴠᴇʟ" with lore "&7ᴛᴏᴘ 10 ᴘᴇᴏᴘʟᴇ ᴡɪᴛʜ ᴛʜᴇ ʙɪɢɢᴇsᴛ ɪsʟand ʟᴇᴠᴇʟ"
+	set {Config::Main::TopFormat} to "<##f9f631>{POS}. &f{NICK} <##f9f631>({AMOUNT})"
+	set {Config::GUIS::Top::TopFormat1} to "<##fff42b>{POS}. &f{NICK} <##fff42b>({AMOUNT})"
+	set {Config::GUIS::Top::TopFormat2} to "<##33f561>{POS}. &f{NICK} <##33f561>({AMOUNT})"
+	set {Config::GUIS::Top::TopFormat3} to "<##fa6bff>{POS}. &f{NICK} <##fa6bff>({AMOUNT})"
+	set {Config::GUIS::Top::TopFormat4} to "<##ff5e5e>{POS}. &f{NICK} <##ff5e5e>({AMOUNT})"
+	set {Config::GUIS::Top::TopFormat5} to "<##8593ff>{POS}. &f{NICK} <##8593ff>({AMOUNT})"
+	set {Config::GUIS::Top::TopFormat6} to "<##fcf932>{POS}. &f{NICK} <##fcf932>({AMOUNT})"
+	wait 1 tick
+
+	set {Config::Main::ChatFormat} to "&e{LEVEL}⭐ &8♢ {COLOR}{ICON}{RANK} &f{NICK} &8» &f{MESSAGE}"
+	set {Config::Main::ChatTooltip} to "<tooltip:&6&l{NICK}'s Profile%nl%&aLevel: &b{LEVEL}⭐%nl%&eMoney: &a${MONEY}%nl%&eBank: &6{BANK}%nl%%nl%&aClan: {CLAN}>"
+
+	set {Config::Main::ClanHelp::1} to "&6/clan &ecreate [tag] &3- &7Creates new Clan"
+	set {Config::Main::ClanHelp::2} to "&6/clan &ejoin [tag] &3- &7Joins to Clan"
+	set {Config::Main::ClanHelp::3} to "&6/clan &einvite [player] &3- &7Invites to Clan"
+	set {Config::Main::ClanHelp::4} to "&6/clan &ekick [player] &3- &7Kicks from Clan"
+	set {Config::Main::ClanHelp::5} to "&6/clan &einfo [tag] &3- &7Shows info about Clan"
+	set {Config::Main::ClanHelp::6} to "&6/clan &ecolor &3- &7Changes color of clan Tag"
+	set {Config::Main::ClanHelp::7} to "&6/clan &eleave &3- &7Leaves current Clan"
+	set {Config::Main::ClanHelp::8} to "&6/clan &edelete &3- &7Deleted current Clan"
+
+	set {Config::Main::EnterClanTag} to "&cEnter Clan Tag!"
+	set {Config::Main::UnknownClan} to "&cThere is no such clan"
+	set {Config::Main::TAGTooShort} to "&cClan Tag is too short!"
+	set {Config::Main::TAGTooLong} to "&cClan Tag is too long!"
+	set {Config::Main::TagExist} to "&cClan Tag is already taken!"
+	set {Config::Main::AlreadyInClan} to "&cYou already have a Clan!"
+	set {Config::Main::NoLeader} to "&cYou are not the leader!"
+	set {Config::Main::NoClan} to "&cYou dont have Clan!"
+	set {Config::Main::ClanCreated} to "&aClan &6&l{CLAN}&a has been created!"
+	set {Config::Main::ClanDeleted} to "&aClan has been deleted by &6&l{PLAYER}&a!"
+	set {Config::Main::ClanDeleted2} to "&aClan has been deleted!"
+	set {Config::Main::Invited} to "&aInvited &6&l{PLAYER}&a to clan!"
+	set {Config::Main::NoInvite} to "&cYou dont have Invite to this clan!"
+	set {Config::Main::InviteReceived1} to "&aReceived invite to clan &6&l{CLAN}"
+	set {Config::Main::InviteReceived2} to "&aTo join {TOOLTIP}&6Click Here&a!"
+	set {Config::Main::InviteTooltip} to "&aClick here to join!"
+	set {Config::Main::AlreadyInvited} to "&cThis person already received Invite!"
+	set {Config::Main::AlreadyInClan} to "&cThis player already have Clan!"
+	set {Config::Main::LeaderCantLeave} to "&cLeader cannot leave Clan!"
+	set {Config::Main::LeftClan} to "&eYou left the &6&l{CLAN} &eclan!"
+	set {Config::Main::SomeoneLeft} to "&aMember &6{PLAYER} &aleft clan!"
+	set {Config::Main::JoinedClan} to "&aJoined to clan &6&l{CLAN}&a!"
+	set {Config::Main::SomeoneJoined} to "&aMember &6{PLAYER} &ajoined to Clan!"
+	set {Config::Main::Kicked} to "&eYou have been kicked out of &6&l{CLAN}"
+	set {Config::Main::SomeoneKicked} to "&aMember &6{PLAYER} &ahas been kicked from Clan!"
+	set {Config::Main::PlayerNotAdded} to "&cThis player is not added!"
+	set {Config::Main::UnknownWarp} to "&cThis warp doesn't exist!"
+	set {Config::Main::WarpTeleport} to "&aTeleported!"
+	set {Config::Main::UpgradePurchased} to "&aUpgrade purchased!"
+	set {Config::Main::ColorPurchased} to "&aSuccessfully purchased {COLOR}&a color!"
+	set {Config::Main::ColorReset} to "&aColors has been reseted!"
+	set {Config::Main::IconsReset} to       "&aIcons has been reseted!"
+	set {Config::Main::NeedPrefix} to "&cYou must have a prefix to select a color!"
+	set {Config::Main::ColorChosed} to "&aYou chosed color {COLOR}&a!"
+	set {Config::Main::PrefixBought} to "&aYou bought &6{PREFIX} &aprefix!"
+	set {Config::Main::ChatGameTitle} to "          &3&l▪ &8&m     &r %formatted gradient("&lFastMath", ("fcfc2a", "fc8721"))% &8&m     &3&l ▪"
+	set {Config::Main::ChatGameDesc} to "       &7Solve this and get &breward&7!"
+	set {Config::Main::ChatGameAsk} to "                 {SPACEFIX}&b{NUM1} {SYMBOL} {NUM2}"
+	set {Config::Main::NobodyAnswer} to "%formatted gradient("&lFastMath", ("fcfc2a", "fc8721"))% | &aNobody knew the answer!"
+	set {Config::Main::GoodAnswer} to "&eCongratulations! &6&l{PLAYER} &awon FastMath!"
+	set {Config::Main::ChatGameRew} to " &a+{MONEY} Money"
+	set {Config::Main::ChatGameReward::*} to 1000 and 9999 # Compartment
+	
+	set {Config::Main::AFKBossbar} to "&dᴍᴀɢɪᴄᴀʟ ᴋᴇʏ &fwill be drawn at: &e{TIME} &7(50%%)"
+	set {Config::Main::KeyReceived} to "&6Yay! &aThe key has been successfully drawn!"
+	set {Config::Main::KeyUnlucky} to "&4Oh no! &cThis time you failed to draw the key!"
+	
+	set {Config::Main::TipsHeader} to "          &3&l▪ &8&m     &r %formatted gradient("&lOneBlock", ("fcfc2a", "fc8721"))% &8&m     &3&l ▪"
+	set {Config::Main::Mess1::*} to "       &7Do you need building &bblocks&7?", "    &7Enter the &eitem shop&7 where you can", "    &7purchase useful items using &6/shop"
+	set {Config::Main::Mess2::*} to "      &7Do you need to sell your &bitems&7?", "    &7Enter the &emarket&7 and list your items", "     &7for a given amount using &6/auction"
+	set {Config::Main::Mess3::*} to "       &7Would you like to upgrade island?", "   &7Upgrade your &eisland&7 and limins to", "    &7earn money faster using &6/upgrades"
+	set {Config::Main::Mess4::*} to "      &7Join our community on &bdiscord", "  &7Join our &ediscord&7 to receive informations", "       &7faster and always be up to date"
+
+	send " &6• &aReloaded &6Main Config" to {ReloadPlayer}
+	wait 2 tick
+
+# --------[ Cinematic ]--------
+	
+	set {Config::Cinematic::SkipMessage} to "&aSkip tutorial using &6Shift"
+	set {Config::Cinematic::Started} to "&aTutorial has started!"
+	set {Config::Cinematic::CommandsOff} to "&cYou can't use command right now!"
+	set {Config::Cinematic::Skipped} to "&aSkipped tutorial!"
+	set {Config::Cinematic::SkipTimes} to "&aClick &6{TIMES} &atimes more to skip!"
+	set {Config::Cinematic::BlockBreakTitle::*} to "", "&aBreak block below you to start!"
+	
+	set {Config::Cinematic::CinematicOnJoin} to true # Start cinematic on first join?
+
+	send " &6• &aReloaded &6Cinematic" to {ReloadPlayer}
+	wait 2 tick
+
+# --------[ Utils1 ]--------
+
+	set {Config::Utils1::HomeCreated} to "&aCreated home &6&l{HOME}&a!"
+	set {Config::Utils1::HomeTeleport} to "&aTeleported to home &6&l{HOME}&a!"
+	set {Config::Utils1::HomeDeleted} to "&aDeleted home {HOME}!"
+	set {Config::Utils1::UnknownHome} to "&cThis home doesn't exist!"
+	set {Config::Utils1::HomeName} to "&cEnter the name of the home!"
+	set {Config::Utils1::NameTooLong} to "&cCome up with a shorter name!"
+	set {Config::Utils1::HouseAlreadyExist} to "&cThere is already a house with this name!"
+	set {Config::Utils1::UnsafePlace} to "&cThis place is not safe!"
+	set {Config::Utils1::HomeLimit} to "&cYou already have the maximum number of homes!"
+	set {Config::Utils1::HomeInCave} to "&cYou can't set home in Cave!"
+	
+	set {Config::Utils1::Balance} to "&e{PLAYER}'s balance: &6&l{MONEY}"
+	set {Config::Utils1::YourBalance} to "&eYour balance: &6&l{MONEY}"
+	set {Config::Utils1::BankBalance} to "&eBank balance: &6&l{MONEY}"
+	set {Config::Utils1::BalTooltip} to "&a{MONEY} Money"
+	set {Config::Utils1::HelpOpWait} to "&cWait 1 minute before next help!"
+	set {Config::Utils1::HelpNoMess} to "&cEnter the message you want to send!"
+	set {Config::Utils1::SmallMess} to "&cDescribe your problem in more detail!"
+	
+	set {Config::Utils1::TpaSelf} to "&cDo you want to teleport to yourself?"
+	set {Config::Utils1::TpaAlready} to "&cYou have already sent a request to this player!"
+	set {Config::Utils1::TpaSent} to "&aA request has been sent to &6&l{PLAYER}&a!"
+	set {Config::Utils1::TpaReceived} to "&aTeleportation request received from &6&l{PLAYER}&a!"
+	set {Config::Utils1::TpaExpired1} to "&cTeleport request to {PLAYER} expired!" 
+	set {Config::Utils1::TpaExpired2} to "&cTeleport request from {PLAYER} expired!"
+	set {Config::Utils1::TpaAccept1} to "&aTeleport request accepted from &6&l{PLAYER}&a!"
+	set {Config::Utils1::TpaAccept2} to "&aPlayer &6&l{PLAYER} &aaccepted the teleport request!"
+	set {Config::Utils1::NoRequest} to "&cYou didn't receive a request from this player!"
+	set {Config::Utils1::Teleported} to "&aTeleported to &6&l{PLAYER}&a!"
+	set {Config::Utils1::CannotAccept} to "&cTeleportation cannot be accepted!"
+		
+	set {Config::Utils1::ReportSent} to "&aThe report has been successfully sent!"
+	set {Config::Utils1::ReportReceived} to "&aReport received! &b(Hover here!)"
+	set {Config::Utils1::ReportSelf} to "&cDo you want to report yourself?"
+	set {Config::Utils1::ReportTooltip} to "&6&lʀᴇᴘᴏʀᴛ%nl%&7Player: &a{PLAYER}%nl%&7Reason: &e{REASON}%nl%%nl%&7Received from: &a{FROM}%nl%%nl%&7Date: &6Now :)"
+
+	set {Config::Utils1::CommandDisabled} to "&cThere is no such command!" # Commands like //calc, /plugins etc
+	set {Config::Utils1::RankColorGold} to "&cThis color can be used by ɢᴏʟᴅ rank!"
+	set {Config::Utils1::RankColorDiamond} to "&cThis color can be used by ᴅɪᴀᴍᴏɴᴅ rank!"
+	set {Config::Utils1::RankCommandGold} to "&cThis command is available from ɢᴏʟᴅ rank"
+	
+	set {Config::Utils1::IslandInfo1} to formatted gradient("  &lISLAND INFO", ("fcfc2a", "fc8721"))
+	set {Config::Utils1::IslandInfo2} to "  &eGenerator Level: &e&l{LEVEL}⭐"
+	set {Config::Utils1::IslandInfo3} to "  &eCurrent Progress: &6&l{PRECENT}%%"
+	set {Config::Utils1::IslandInfo4} to "   {PROGRESSBAR}"
+
+	send " &6• &aReloaded &6Utils1" to {ReloadPlayer}
+	wait 2 tick
+
+# --------[ Utils2 ]--------
+
+	set {Config::Utils2::SellWandItem} to stick with enchantment glint named "%formatted gradient("&lSELLWAND", ("f9a600", "f8f04b"))% &8[&b{USES} Uses&8]"
+	set {Config::Utils2::SellWandLore::*} to " &7This item will help you sell", " &7items in your chests faster!", "", " &e&nInformations", " &3- &7Remaining uses: &6{USES}", "", " &7All &6Items&7 in the chest will be", " &7sold and their &eValue&7 will be", " &7sent straight to you!"
+	set {Config::Utils2::NotYourChest} to "&cYou can't sell items in this chest!"
+	set {Config::Utils2::Nothingtosell} to "&cSellwand has nothing to sell!"
+	set {Config::Utils2::SellwandDestroyed} to "&cSellwand has been destroyed!"
+	set {Config::Utils2::Success} to "&aSellwand sold &6&l{ITEMS} items! &7(total of {TOTAL} Money)"
+	set {Config::Utils2::SellDelay} to "&cWait 5 seconds before sell!"
+
+	set {Config::Utils2::Event::Duration} to 300 # (in seconds) (You can change how often events start in Generators.sk [look for 'every 30 minutes:'])
+	set {Config::Utils2::Event::Header} to "           &3&l▪ &8&m     &r {TITLE} &8&m     &3&l ▪"
+	set {Config::Utils2::Event::Title} to "&l{EVENT} Event!"
+	set {Config::Utils2::Event::DoubleXP::*} to "        &7Each &eExperience &7point you earn will be", "     &6Multiplied&7 by &a2 &7and added to your progress!"
+	set {Config::Utils2::Event::DoubleDrop::*} to "         &7Your &eGenerator&7 will give you 2 times", "                &7more items than normal!"
+	set {Config::Utils2::EventName::DoubleXP} to "Double Exp"
+	set {Config::Utils2::EventName::DoubleDrop} to "Double Drop"
+	set {Config::Utils2::EventName::MinutesPrefix} to "Minutes"
+	set {Config::Utils2::EventName::EventTitle} to "The {EVENT} event is currently ongoing!"
+	set {Config::Utils2::EventName::EventTitleLength} to 32 # If title dont fit in frame after translation, increase this number :D
+	set {Config::Utils2::EventName::DurTitle} to          "       &7Event &b{EVENT}&7 will last for &b{TIME}&7!"
+	set {Config::Utils2::Event::End} to " &7Event &6&l{EVENT}&7 is over!"
+
+	# Text don't fit in frame after translation? Try to change numbers!
+	# First one = Background Size
+	# Second one = Distance from left to right (Bigger number = Text further to the left)
+	# Last one = Same as Second one but less change
+
+	set {Config::Utils2::Tutorial::Start} to            "&6Break block to start Adventure"
+	set {Config::Utils2::Tutorial::ClaimKit} to         "&6Claim your Player Kit /kits"
+	set {Config::Utils2::Tutorial::ReachLevel2} to      "&6Reach Generator Level 2"
+	set {Config::Utils2::Tutorial::ExpandIsland} to     "&6Enlarge your island ({AMOUNT}/32)"
+	set {Config::Utils2::Tutorial::IlluminateIsland} to "&6Illuminate the island ({AMOUNT}/4)"
+	set {Config::Utils2::Tutorial::PlaceSapling} to     "&6Place the Sapling on the island"
+	set {Config::Utils2::Tutorial::PlaceChests} to      "&6Place some Chests on the island ({AMOUNT}/4)"
+	set {Config::Utils2::Tutorial::ReachLevel5} to      "&6Reach Generator Level 5"
+	set {Config::Utils2::Tutorial::ExpandIsland2} to    "&6Enlarge your island ({AMOUNT}/32)"
+	set {Config::Utils2::Tutorial::CreateFarm} to       "&6Create Sugarcane/Cactus Farm"
+	set {Config::Utils2::Tutorial::CraftPickaxe} to     "&6Craft Diamond Pickaxe"
+	set {Config::Utils2::Tutorial::ReachLevel10} to     "&6Reach Generator Level 10"
+	set {Config::Utils2::Tutorial::ReachUnderGround} to "&6Reach Underground Biome"
+
+	set {Config::Utils2::Boosters::DoubleXP} to heart of the sea with enchantment glint named "%formatted gradient("&lDouble XP Booster", ("f9a600", "f8f04b"))% &8[&b10 Minutes&8]" with lore " &7This Booster will make you gain", " &7twice as much Exp after destroying", " &7a magic block on your island!", "", " &eInformations", " &3- &7Duration: &610 Minutes", "", "&aRight click to Activate!"
+	set {Config::Utils2::Boosters::DoubleDrop} to heart of the sea with enchantment glint named "%formatted gradient("&lDouble Drop Booster", ("f9a600", "f8f04b"))% &8[&b10 Minutes&8]" with lore " &7This Booster will make you gain", " &7twice as much Items after destroying", " &7a magic block on your island!", "", " &eInformations", " &3- &7Duration: &610 Minutes", "", "&aRight click to Activate!"
+	set {Config::Utils2::Boosters::DoubleXPPrefix} to "Double XP"
+	set {Config::Utils2::Boosters::DoubleDropPrefix} to "Double Drop"
+	set {Config::Utils2::Boosters::ActivatedDoubleXP} to "&aActivated <##FCA805>&lDouble Xp Booster&a!"
+	set {Config::Utils2::Boosters::ActivatedDoubleDrop} to "&aActivated <##FCA805>&lDouble Drop Booster&a!"
+	set {Config::Utils2::Boosters::ActivatedInfo} to " &6• &eBooster activated for 10 Minutes"
+	
+	set {Config::Utils2::Boosters::ActionBarTitle} to "{TITLE} &b{TIMER}"
+	set {Config::Utils2::Boosters::ActionBarTitleDual} to "{TITLE1} &b{TIMER1} &8| {TITLE2} &b{TIMER2}"
+	set {Config::Utils2::Boosters::ActionBarLoading} to "Loading..."
+
+	set {Config::Utils2::GlobalFlyGUIName::Default} to "&f"
+	set {Config::Utils2::GlobalFlyGUIName::Bedrock} to "&8Global Fly"
+	set {Config::Utils2::Item1} to gold nugget named "<##f9f631>Deposit &l1000$" with lore "", "&7ᴅᴇᴘᴏsɪᴛ &61000 ᴄᴏɪɴs&7 ғor ᴀᴄᴄᴇss", "&7ᴛᴏ ғʟʏɪɴɢ ғor ᴀʟʟ ᴘʟᴀʏᴇʀs!", "", " <##92f900>☄ &fᴀᴍᴏᴜɴᴛ: <##92f900>1000$", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴅᴇᴘᴏsɪᴛ!"
+	set {Config::Utils2::Item2} to gold ingot named "<##f9f631>Deposit &l5.000$" with lore "", "&7ᴅᴇᴘᴏsɪᴛ &65000 ᴄᴏɪɴs&7 ғor ᴀᴄᴄᴇss", "&7ᴛᴏ ғʟʏɪɴɢ ғor ᴀʟʟ ᴘʟᴀʏᴇʀs!", "", " <##92f900>☄ &fᴀᴍᴏᴜɴᴛ: <##92f900>5000$", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴅᴇᴘᴏsɪᴛ!"
+	set {Config::Utils2::Item3} to golden horse armor named "<##f9f631>Deposit &l10.000$" with lore "", "&7ᴅᴇᴘᴏsɪᴛ &610000 ᴄᴏɪɴs&7 ғor ᴀᴄᴄᴇss", "&7ᴛᴏ ғʟʏɪɴɢ ғor ᴀʟʟ ᴘʟᴀʏᴇʀs!", "", " <##92f900>☄ &fᴀᴍᴏᴜɴᴛ: <##92f900>10000$", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴅᴇᴘᴏsɪᴛ!"
+	set {Config::Utils2::Item4} to golden carrot named "<##f9f631>Deposit &l25.000$" with lore "", "&7ᴅᴇᴘᴏsɪᴛ &625000 ᴄᴏɪɴs&7 ғor ᴀᴄᴄᴇss", "&7ᴛᴏ ғʟʏɪɴɢ ғor ᴀʟʟ ᴘʟᴀʏᴇʀs!", "", " <##92f900>☄ &fᴀᴍᴏᴜɴᴛ: <##92f900>25000$", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴅᴇᴘᴏsɪᴛ!"
+	set {Config::Utils2::Item5} to gold block named "<##f9f631>Deposit &l100.000$" with lore "", "&7ᴅᴇᴘᴏsɪᴛ &6100000 ᴄᴏɪɴs&7 ғor ᴀᴄᴄᴇss", "&7ᴛᴏ ғʟʏɪɴɢ ғor ᴀʟʟ ᴘʟᴀʏᴇʀs!", "", " <##92f900>☄ &fᴀᴍᴏᴜɴᴛ: <##92f900>100000$", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴅᴇᴘᴏsɪᴛ!"
+
+	set {Config::Utils2::GlobalFlyRequired} to 1000000
+	set {Config::Utils2::GlobalFlyMoneyPrefix} to "&e{MONEY}$&3/&6{REQUIRED}$ &7({PERCENT}%%)"
+	set {Config::Utils2::GlobalFlyMoneyPrefixFull} to "<##FCA805>{MONEY}$&3/<##FCA805>{REQUIRED}$ &7({PERCENT}%%)"
+	set {Config::Utils2::GlobalFlyAnimationLoc} to location at -13.5, 118, 19.5 in world "world"
+	set {Config::Utils2::GlobalFlyHoloName} to "ServerFly"
+	set {Config::Utils2::GlobalFlyHoloLine1} to "8"
+	set {Config::Utils2::GlobalFlyDeposit} to "&aDeposited &6&l{AMOUNT} &aMoney for Global Fly!"
+	set {Config::Utils2::GlobalFlyTitle} to "              &3&l▪ &8&m     &r %formatted gradient("&lGlobal Fly", ("fcfc2a", "fc8721"))% &8&m     &3&l ▪"
+	set {Config::Utils2::GlobalFlyMess1} to "      &6Global flying &7has been enabled&7 for the"
+	set {Config::Utils2::GlobalFlyMess2} to "          &7next &a&n30 minutes&7 of server play!"
+	set {Config::Utils2::GlobalFlyMess3} to "                &3Enable flying using &6/fly"
+	set {Config::Utils2::GlobalFlyTitleEnd} to "              &3&l▪ &8&m     &r %formatted gradient("&lGlobal Fly", ("fcfc2a", "fc8721"))% &8&m     &3&l ▪"
+	set {Config::Utils2::GlobalFlyMess1End} to "      &6Global flying&7 has been disabled! To enable"
+	set {Config::Utils2::GlobalFlyMess2End} to "        &7it again collect the &anecessary&7 money!"
+	set {Config::Utils2::GlobalFlyMess3End} to "            &3Deposit coins using &6/globalfly"
+	set {Config::Utils2::GlobalFlyInfo1} to "&a[ᴄʟɪᴄᴋ ᴛᴏ ᴅᴏɴᴀᴛᴇ]"
+	set {Config::Utils2::GlobalFlyInfo2} to "<##FCA805>[ɢʟᴏʙᴀʟ ғʟʏ ᴇɴᴀʙʟᴇᴅ]"
+	set {Config::Utils2::GlobalFlyHoloLine2} to "10"
+	set {Config::Utils2::GlobalFlyEnabled} to "&aGlobal Fly is currently enabled!"
+	set {Config::Utils2::NotEnough} to "&cYou don't have enough Money!"
+
+	send " &6• &aReloaded &6Utils2" to {ReloadPlayer}
+
+# --------[ Dungeons ]--------
+
+	set {Config::Dungeons::AvailableCommands::*} to "leave", "feed", "kit", "shop", "ranks", "store", "dungeonhelp"
+	set {Config::Dungeons::RequiredPlayers} to 1
+	set {Config::Dungeons::Counter} to 15
+	set {Config::Dungeons::DamageBlood} to true
+	set {Config::Dungeons::DungeonPrefix} to formatted gradient("&lDungeons", ("de3131", "ff5c5c"))
+	
+	set {Config::Dungeons::DungeonTitle} to "          &3&l▪ &8&m     &r {PREFIX} &8&m     &3&l ▪"
+	set {Config::Dungeons::DungeonOpen::*} to "       &7Dungeons has just started!", "      &7If you want to join dungeons", "        &7type command &e/dungeons"
+	set {Config::Dungeons::DungeonClosed::*} to "      &7Dungeons have been closed!", "      &7The &cboss&7 was not defeated in", "            &7the allotted time!"
+	set {Config::Dungeons::DungeonEnd::*} to "       &7Dungeons have been completed!", "  &7Congratulations on completing the dungeons!", "        &7Next Dungeons comming soon!"
+
+	set {Config::Dungeons::CloseTitle::*} to "&4&lX", "&cDungeons has been closed!"
+	set {Config::Dungeons::CloseMess} to "&cDungeons has been closed!"
+	set {Config::Dungeons::Finished} to "&cDungeons are Finished!"
+	set {Config::Dungeons::CountdownStop} to "&eThe countdown has been interrupted!"
+	set {Config::Dungeons::Sarting} to "&aStarting in &6&l{SECONDS} &aseconds!"
+	set {Config::Dungeons::BossDefeated} to "&6&lSUCCESS! &aBoss has been defeated!"
+	set {Config::Dungeons::PortalUsed} to "&6&lSUCCESS! &aDungeon has been completed!"
+	set {Config::Dungeons::KeyReceived} to " &e&nKey to the gate has been received!"
+	set {Config::Dungeons::RoomCleared} to "&6&lSUCCESS! &aRoom &6&l{ROOM} &ahas been cleared!"
+	set {Config::Dungeons::CommandDisabled::*} to "&cCommand while Dungeons are disabled!", " &a&nIf you want to quit, type /leave"
+	set {Config::Dungeons::NotInDungeons} to "&cYou are not in Dungeons!"
+	set {Config::Dungeons::AlreadyInDungeons} to "&cYou are already in Dungeons!"
+	set {Config::Dungeons::DungeonsClosed} to "&cDungeon are currently closed!"
+	set {Config::Dungeons::PlayerJoined} to "&6&l{PLAYER}&a joined Dungeons! &6({PLAYERS})"
+	set {Config::Dungeons::PlayerLeft} to "&6&l{PLAYER}&a left Dungeons! &6({REMAINING})"
+	wait 2 tick
+	set {Config::Dungeons::YouJoined} to "&aYou joined Dungeons!"
+	set {Config::Dungeons::YouLeft} to "&aYou left Dungeons!"
+	set {Config::Dungeons::Death::*} to "&cYou were killed by monsters!", " &a&nYou haven't lost anything, keep playing :)"
+	set {Config::Dungeons::Received} to " &e&nReceived&r &6&l&n{ITEM}&r &e&nfrom chest!"
+	set {Config::Dungeons::FoundChest} to "&6&l{PLAYER} &aFound magic Chest!"
+	set {Config::Dungeons::NoKey} to "&cYou dont have keys!"
+	set {Config::Dungeons::BossGate} to "&cDefeat the boss and the gate will open!"
+	set {Config::Dungeons::StartGate} to "&cThe gate will open when the dungeons start!"
+	set {Config::Dungeons::GateLater} to "&cUnlock the previous gates first!"
+	set {Config::Dungeons::GateOpen} to "&6&l{PLAYER} &aopened the gate to the next area!"
+	
+	set {Config::Dungeons::StartTitle::*} to "&7", "&aStart!"
+	set {Config::Dungeons::TimerTitle::*} to "&c&l{SECONDS}", "&aGet ready!"
+	set {Config::Dungeons::VictoryTitle::*} to "&7", "<##FCA805>&lVICTORY!"
+	set {Config::Dungeons::StartSoon::*} to "&c&l{SECONDS}", "&aSeconds to start!"
+	
+	set {Config::Dungeons::WaitingForPlayers} to "{PREFIX} &7| &aWaiting for players &e(&a{CURRENT}&b/&6{REQUIRED}&e)"
+	set {Config::Dungeons::NextWaveIn} to "&aNext wave in &6&l{KILLS} &aKills!"
+	set {Config::Dungeons::BossHealthBar} to "&c&lBOSS HEALTH &a(&6{HP}&e/&6{MAXHP}&a)"
+	set {Config::Dungeons::StartingBar} to "&aStarting in &6&l{SECONDS} &aseconds!"
+	set {Config::Dungeons::WaveStarting} to "&aWave &6&l{WAVE} &astarting in &6&l{SECONDS} &aseconds!"
+	
+	set {Config::Dungeons::HealthTag} to "&c{NAME} &a{HEALTH}&e/&6{MAXHEALTH} &c❤"
+	set {Config::Dungeons::DamageBlood} to true
+	set {Config::Dungeons::CinematicTime} to 6
+	set {Config::Dungeons::BossHealth} to 250
+	set {Config::Dungeons::GlobDiff} to 1 # Changing this to for example 1.5, mobs will spawn with armors, swords etc. often
+	set {Config::Dungeons::DropRate} to 1 # Same as Global Difficulty. Bigger number = more drops from mobs
+
+	set {Config::Dungeons::DungeonStartTime} to "06:00PM" # Date from CET ((Central European Time)
+	set {Config::Dungeons::DungeonEndTime} to "07:00PM" # Date from CET ((Central European Time)
+
+	send " &6• &aReloaded &6Dungeons" to {ReloadPlayer}
+	wait 2 tick
+
+# --------[ Discord ]--------
+
+	set {Config::Discord::BotToken} to "MTMxMjc5MDk0MTQxNjk0Nzc2Mg.GojNTA.n8LCEdnr893jSdtriMImkeOhxHKfru2cWtK8Ig"
+
+	set {Config::Discord::UserNotFound} to "The nickname could not be found in the database! Check if you entered it correctly."
+	set {Config::Discord::UserOffline} to "This player is offline!"
+	set {Config::Discord::Embed::Title} to "{PLAYER}'s Profile"
+	set {Config::Discord::Embed::Footer} to "Informations about {PLAYER}"
+	set {Config::Discord::Embed::FooterIcon} to "http://cravatar.eu/helmhead/{PLAYER}/128.png"
+	set {Config::Discord::Embed::Thumbnail} to "http://cravatar.eu/helmhead/{PLAYER}/128.png"
+
+	send " &6• &aReloaded &6Discord" to {ReloadPlayer}
+	wait 1 tick
+
+# --------[ Update 2.0 ]--------
+
+	set {Config::Update::QuestsGUIName::Default} to "&f"
+	set {Config::Update::QuestsGUIName::Bedrock} to "&8Quests"
+	set {Config::Update::Quests::*} to "Mining", "Farming", "Fishing", "Chopping", "Fighting", "Enchanting", "Building", "Crafting"
+	set {Config::Update::QuestsSelect} to "<##f9f631>&l{TYPE} <##f9f631>Quests"
+	set {Config::Update::QuestsSelectLore::*} to "", "&7ᴄᴏᴍᴘʟᴇᴛᴇ ᴅɪғғᴇʀᴇɴᴛ ǫᴜᴇsᴛs ғʀᴏᴍ", "&7ᴅɪғғᴇʀᴇɴᴛ ᴄᴀᴛᴇɢᴏʀɪᴇs ᴛᴏ ᴇᴀʀɴ", "&7ᴠᴀʀɪᴏᴜs ᴀᴍᴀᴢɪɴɢ ʀᴇᴡᴀʀᴅs!", "", "&fsᴛᴀᴛɪsᴛɪᴄs:", " <##f9f631>☄ &fᴄᴏᴍᴘʟᴇᴛᴇᴅ: <##f9f631>{CURRENT}/{MAX}", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ sᴇʟᴇᴄᴛ!"
+
+	set {Config::Update::QuestListGUIName::Default} to "&f"
+	set {Config::Update::QuestListGUIName::Bedrock} to "&8Select Quest"
+	set {Config::Update::QuestListNextPage} to gold nugget with custom model data 7015 named "&aNext Page"
+	set {Config::Update::QuestListPrevPage} to gold nugget with custom model data 7016 named "&aPrevious Page"
+	set {Config::Update::QuestListBack} to gold nugget with custom model data 7000 named "&cBack"
+	set {Config::Update::QuestListStart} to "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ sᴛᴀʀᴛ!"
+	set {Config::Update::QuestListContinue} to "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴄᴏɴᴛɪɴᴜᴇ!"
+	set {Config::Update::QuestListActive} to "&aᴛʜɪs ǫᴜᴇsᴛ ɪs ᴄᴜʀʀᴇɴᴛʟʏ ᴀᴄᴛɪᴠᴇ!"
+	set {Config::Update::QuestListClaim} to "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴄʟᴀɪᴍ ʀᴇᴡᴀʀᴅ!"
+	set {Config::Update::QuestListCompleted} to "&aᴛʜɪs ǫᴜᴇsᴛ ʜᴀs ʙᴇᴇɴ ᴄᴏᴍᴘʟᴇᴛᴇᴅ!"
+	set {Config::Update::QuestListItemClaim::Name} to "<##f9f631>&l{QUEST} <##f9f631>Quest &7• <##f9f631>{NAME} &l{TIER}"
+	set {Config::Update::QuestListItemClaim::Lore::*} to "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##f89b1d>☄ &fᴏʙᴊᴇᴄᴛɪᴠᴇ: <##e2a555>{OBJECTIVE}", " <##38ff26>⌚ &fᴘʀᴏɢʀᴇss: <##38ff26>{PROGRESS}", "", "&fʀᴇᴡᴀʀᴅs:", " <##92f300>$ &fᴍᴏɴᴇʏ: <##92f300>{MONEY}$"
+	set {Config::Update::QuestListItemCompleted::Name} to "<##f9f631>&l{QUEST} <##f9f631>Quest &7• <##f9f631>{NAME} &l{TIER}"
+	set {Config::Update::QuestListItemCompleted::Lore::*} to "&fʀᴇᴡᴀʀᴅs:", " <##92f300>$ &fᴍᴏɴᴇʏ: <##92f300>{MONEY}$"
+	set {Config::Update::QuestListItemCurrent::Name} to "<##f9f631>&l{QUEST} <##f9f631>Quest &7• <##f9f631>{NAME} &l{TIER}"
+	set {Config::Update::QuestListItemCurrent::Lore::*} to "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##f89b1d>☄ &fᴏʙᴊᴇᴄᴛɪᴠᴇ: <##e2a555>{OBJECTIVE}", " <##84de02>⌚ &fᴘʀᴏɢʀᴇss: <##84de02>{PROGRESS}", "", "&fʀᴇᴡᴀʀᴅs:", " <##92f300>$ &fᴍᴏɴᴇʏ: <##92f300>{MONEY}$"
+	set {Config::Update::QuestListItemLocked::Name} to "<##ff4545>&l{QUEST} <##ff4545>Quest Locked"
+	set {Config::Update::QuestListItemLocked::Lore::*} to "", "&7ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪs ǫᴜᴇsᴛ, ʏᴏᴜ ᴍᴜsᴛ ᴄᴏᴍᴘʟᴇᴛᴇ ᴛʜᴇ", "&7ᴘʀᴇᴠɪᴏᴜs ǫᴜᴇsᴛ ᴏғ ᴛʜᴇ sᴀᴍᴇ ᴄᴀᴛᴇɢᴏʀʏ!", "", "&fʀᴇǫᴜɪʀᴇᴍᴇɴᴛs:", " <##f89b1d>☄ &fᴄᴏᴍᴘʟᴇᴛᴇᴅ: <##f89b1d><##f9f631>{QUEST}"
+	wait 1 tick
+
+	set {Config::Update::QuestRewards::Mining::Steps::*} to 30 and 60 and 90
+	set {Config::Update::QuestRewards::Mining::Rewards::*} to 250 and 750 and 1250
+	set {Config::Update::QuestList::Mining::*} to cobblestone and coal ore and iron ore and gold ore and lapis ore and redstone ore and diamond ore and emerald ore and nether quartz ore and obsidian
+	set {Config::Update::QuestNames::Mining::*} to "Cobblestone", "Coal Ore", "Iron Ore", "Gold Ore", "Lapis Ore", "Redstone Ore", "Diamond Ore", "Emerald Ore", "Quartz Ore", "Obsidian"
+	set {Config::Update::QuestDesc::Mining::*} to "&8You need to mine a given amount of this", "&8resource to receive the reward"
+	set {Config::Update::QuestInfo::Mining} to "Mine {AMOUNT} {RESOURCE}"
+
+	set {Config::Update::QuestRewards::Farming::Steps::*} to 50 and 100 and 150
+	set {Config::Update::QuestRewards::Farming::Rewards::*} to 250 and 500 and 750
+	set {Config::Update::QuestList::Farming::*} to wheat and beetroot and melon and pumpkin and carrot and potato and sugar cane and cocoa beans and bamboo
+	set {Config::Update::QuestList::FarmingActive::*} to wheat[age=7] and beetroots[age=3] and melon and carved pumpkin and carrots[age=7] and potatoes[age=7] and sugar cane and cocoa[age=2] and bamboo
+	set {Config::Update::QuestNames::Farming::*} to "Wheat", "Beetroot", "Melon", "Pumpkin", "Carrot", "Potato", "Sugar Cane", "Cocoa Beans", "Bamboo"
+	set {Config::Update::QuestDesc::Farming::*} to "&8You need to collect a given amount of this", "&8crops to receive the reward"
+	set {Config::Update::QuestInfo::Farming} to "Collect {AMOUNT} {RESOURCE}"
+
+	set {Config::Update::QuestRewards::Chopping::Steps::*} to 30 and 75 and 135
+	set {Config::Update::QuestRewards::Chopping::Rewards::*} to 250 and 650 and 1050
+	set {Config::Update::QuestList::Chopping::*} to oak log and birch log and acacia log and spruce log and dark oak log and jungle log and cherry log and warped stem and crimson stem
+	set {Config::Update::QuestNames::Chopping::*} to "Oak log", "Birch log", "Acacia log", "Spruce log", "Dark oak log", "Jungle log", "Cherry log", "Warped stem", "Crimson stem"
+	set {Config::Update::QuestDesc::Chopping::*} to "&8You need to chop a given amount of this", "&8wood to receive the reward"
+	set {Config::Update::QuestInfo::Chopping} to "Chop {AMOUNT} {RESOURCE}"
+
+	set {Config::Update::QuestRewards::Building::Steps::*} to 150 and 250 and 500
+	set {Config::Update::QuestRewards::Building::Rewards::*} to 250 and 500 and 750
+	set {Config::Update::QuestList::Building::*} to stone and stone bricks and cobblestone and andesite and diorite and granite and sandstone and chiseled sandstone and cut sandstone and oak planks and oak log and oak leaves and moss block and bricks block and prismarine and prismarine bricks and bone block
+	set {Config::Update::QuestNames::Building::*} to "Stone", "Stone Bricks", "Cobblestone", "Andesite", "Diorite", "Granite", "Sandstone", "Chiseled sandstone", "Cut sandstone", "Oak planks", "Oak log", "Oak leaves", "Moss block", "Bricks", "Prismarine", "Prismarine bricks", "Bone block"
+	set {Config::Update::QuestDesc::Building::*} to "&8You need to place a given amount of this", "&8block to receive the reward"
+	set {Config::Update::QuestInfo::Building} to "Place {AMOUNT} {RESOURCE}"
+
+	set {Config::Update::QuestRewards::Fishing::Steps::*} to 5 and 10 and 15
+	set {Config::Update::QuestRewards::Fishing::Rewards::*} to 2500 and 5000 and 7500
+	set {Config::Update::QuestList::Fishing::*} to cod and salmon and tropical fish and pufferfish and name tag and nautilus shell and saddle
+	set {Config::Update::QuestNames::Fishing::*} to "Raw cod", "Raw salmon", "Tropical fish", "Pufferfish", "Name tag", "Nautilus shell", "Saddle"
+	set {Config::Update::QuestDesc::Fishing::*} to "&8You need to catch a given amount of this", "&8block to receive the reward"
+	set {Config::Update::QuestInfo::Fishing} to "Catch {AMOUNT} {RESOURCE}"
+
+	set {Config::Update::QuestRewards::Fighting::Steps::*} to 5 and 15 and 25
+	set {Config::Update::QuestRewards::Fighting::Rewards::*} to 250 and 500 and 750
+	set {Config::Update::QuestList::Fighting::*} to rotten flesh and bone and gunpowder and cobweb and slime ball and magma cream and phantom membrane and shulker shell
+	set {Config::Update::QuestList::FightingActive::*} to "zombie", "skeleton", "creeper", "spider", "slime", "magma cube", "phantom", "shulker" # Dont translate (english minecraft mobs names)
+	set {Config::Update::QuestNames::Fighting::*} to "Zombie", "Skeleton", "Creeper", "Spider", "Slime", "Magma cube", "Phantom", "Shulker"
+	set {Config::Update::QuestDesc::Fighting::*} to "&8You need to kill a given amount of this", "&8mob to receive the reward"
+	set {Config::Update::QuestInfo::Fighting} to "Kill {AMOUNT} {RESOURCE}"
+
+	set {Config::Update::QuestRewards::Enchanting::Steps::*} to 5 and 15 and 25
+	set {Config::Update::QuestRewards::Enchanting::Rewards::*} to 500 and 1500 and 2500
+	set {Config::Update::QuestList::EnchantingActive::*} to "swords", "pickaxes", "axes", "shovels" and bow and crossbow and trident and "helmets", "chestplates", "leggings", "boots" # Dont translate (minecraft item tags)
+	set {Config::Update::QuestList::Enchanting::*} to diamond sword and golden pickaxe and iron axe and netherite shovel and bow and crossbow and trident and diamond helmet and golden chestplate and chainmail leggings and iron boots
+	set {Config::Update::QuestNames::Enchanting::*} to "Sword", "Pickaxe", "Axe", "Shovel", "Bow", "Crossbow", "Trident", "Helmet", "Chestplate", "Leggings", "Boots"
+	set {Config::Update::QuestDesc::Enchanting::*} to "&8You need to enchant a given amount of this", "&8item to receive the reward"
+	set {Config::Update::QuestInfo::Enchanting} to "Enchant {AMOUNT} {RESOURCE}"
+
+	set {Config::Update::QuestRewards::Crafting::Steps::*} to 64 and 128 and 256
+	set {Config::Update::QuestRewards::Crafting::Rewards::*} to 500 and 1500 and 2500
+	set {Config::Update::QuestList::CraftingActive::*} to "planks" and chest and stick and "doors", "stairs", "slabs" and torch and ladder and "trapdoors", "fences", "concrete_powder", "beds" and lantern and armor stand and item frame and painting # Dont translate (minecraft item tags)
+	set {Config::Update::QuestList::Crafting::*} to oak planks and chest and stick and oak doors and oak stairs and oak slab and torch and ladder and oak trapdoor and oak fence and red concrete powder and red bed and lantern and armor stand and item frame and painting
+	set {Config::Update::QuestNames::Crafting::*} to "Planks", "Chests", "Sticks", "Doors", "Stairs", "Slabs", "Torches", "Ladders", "Trapdoors", "Fence", "Concrete powder", "Bed", "Lanterns", "Armor stands", "Item frames", "Paintings"
+	set {Config::Update::QuestDesc::Crafting::*} to "&8You need to craft a given amount of this", "&8items to receive the reward"
+	set {Config::Update::QuestInfo::Crafting} to "Craft {AMOUNT} {RESOURCE}"
+
+
+	set {Config::Update::Pets::GUIName::Default} to "&f"
+	set {Config::Update::Pets::GUIName::Bedrock} to "&8Pets"
+	set {Config::Update::Pets::Info} to bone named "<##fcf932>Pets" with lore "&7ᴠɪᴇᴡ ᴀɴᴅ ᴍᴀɴᴀɢᴇ ᴀʟʟ ᴏғ ʏᴏᴜʀ ᴘᴇᴛs", "", "&7ʟᴇᴠᴇʟ ᴜᴘ ʏᴏᴜʀ ᴘᴇᴛs ʙʏ ᴘʟᴀʏɪɴɢ", "&7ᴀɴᴅ ʜᴀᴠɪɴɢ ғᴜɴ ᴏɴ ᴛʜᴇ sᴇʀᴠᴇʀ!", "", " <##efc422>☄ &fsᴇʟᴇᴄᴛᴇᴅ ᴘᴇᴛ: <##efc422>{PET}"
+	set {Config::Update::Pets::Summon} to "&eʟᴇғᴛ ᴄʟɪᴄᴋ ᴛᴏ sᴜᴍᴍᴏɴ!"
+	set {Config::Update::Pets::Despawn} to "&cʟᴇғᴛ-ᴄʟɪᴄᴋ ᴛᴏ ᴅᴇsᴘᴀᴡɴ!"
+	set {Config::Update::Pets::Convert} to "&eʀɪɢʜᴛ-ᴄʟɪᴄᴋ ᴛᴏ ᴄᴏɴᴠᴇʀᴛ ᴛᴏ ᴀɴ ɪᴛᴇᴍ!"
+	set {Config::Update::Pets::Close} to gold nugget with custom model data 7000 named "&cClose"
+	set {Config::Update::Pets::WalkingSpeed} to true # Increase Walking Speed
+	set {Config::Update::Pets::FlyingSpeed} to true # Increasde Flying Speed
+	
+	set {Config::Update::PetFormat::MagicEgg::Name} to "&aMagic Egg"
+	set {Config::Update::PetFormat::MagicEgg::Lore::*} to "", "&7ᴀғᴛᴇʀ ᴘʟᴀᴄɪɴɢ, ʏᴏᴜ ᴡɪʟʟ ʀᴇᴄᴇɪᴠᴇ", "&7ᴀ ʀᴀɴᴅᴏᴍ ᴘᴇᴛ ᴡɪᴛʜ ᴀ ʀᴀɴᴅᴏᴍ", "&7ʀᴀʀɪᴛʏ ᴛʜᴀᴛ ᴡɪʟʟ ɪɴᴄʀᴇᴀsᴇ ʏᴏᴜʀ", "&7sᴘᴇᴇᴅ ᴀɴᴅ ᴛᴏᴋᴇɴ ᴍᴜʟᴛɪᴘʟɪᴇʀ", "", "&aRight click to use!"
+	set {Config::Update::PetFormat::Lore} to "&8ᴏɴᴇʙʟᴏᴄᴋ ᴘᴇᴛ"
+	set {Config::Update::PetFormat::Common} to "COMMON"
+	set {Config::Update::PetFormat::Uncommon} to "UNCOMMON"
+	set {Config::Update::PetFormat::Rare} to "RARE"
+	set {Config::Update::PetFormat::Epic} to "EPIC"
+	set {Config::Update::PetFormat::Legendary} to "LEGENDARY"
+	set {Config::Update::PetFormat::Exclusive} to "EXCLUSIVE"
+	set {Config::Update::PetFormat::FullName} to "&7[Lvl {LEVEL}] {COLOR}{NAME}"
+	set {Config::Update::PetFormat::SpeedMulti} to " <##efc422>🔥 &fsᴘᴇᴇᴅ ᴍᴜʟᴛɪᴘʟɪᴇʀ: <##efc422>{EXP}x"
+	set {Config::Update::PetFormat::TokensMulti} to " <##fcf932>☄ &fᴛᴏᴋᴇɴs ᴍᴜʟᴛɪᴘʟɪᴇʀ: <##fcf932>{TOKENS}x"
+	set {Config::Update::PetFormat::MaxBar::*} to " &7Pet Level {LEVEL}: &a100&6%%", "{BAR} &aMax"
+	set {Config::Update::PetFormat::Progress::*} to " &7Progress to level {LEVEL}: &a{PERCENT}%%", "{BAR} &a{EXP}&6/&e{REQ}"
+	set {Config::Update::PetFormat::AddToMenu} to "&aʀɪɢʜᴛ-ᴄʟɪᴄᴋ ᴛᴏ ᴀᴅᴅ ᴘᴇᴛ ᴛᴏ ᴍᴇɴᴜ!"
+	set {Config::Update::PetLevelup} to "&aYour {PET} &alevelled up to level &9{LEVEL}&a!"
+	set {Config::Update::PetAddedtoMenu} to "&aSuccessfully added {NAME}&a to your pet menu!"
+	set {Config::Update::PetLimit} to "&cReached limit of pets in your pet menu!"
+	set {Config::Update::Summoned} to "&aYou summoned your {NAME}&a!"
+	set {Config::Update::Despawn} to "&aYou despawned your {NAME}&a!"
+	wait 1 tick
+
+	set {Config::Update::Tokens::Default} to "&f"
+	set {Config::Update::Tokens::Bedrock} to "&8Tokens"
+	set {Config::Update::Tokens::Purchased} to "&aᴘᴜʀᴄʜᴀsᴇᴅ!"
+	set {Config::Update::Tokens::ClickToBuy} to "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʙᴜʏ!"
+	set {Config::Update::Tokens::Info} to book with enchantment glint named "&aHow to get Tokens?" with lore " &7ᴛʜᴇ &bғɪʀsᴛ &7ᴡᴀʏ ɪs ᴛᴏ ᴘʟᴀʏ ᴏɴ ᴀ sᴇʀᴠᴇʀ.", " &7ғᴏʀ ᴇᴠᴇʀʏ &e30 ᴍɪɴᴜᴛᴇs&7 sᴘᴇɴᴛ, ʏᴏᴜ ᴡɪʟʟ", " &7ʀᴇᴄᴇɪᴠᴇ &d5 Tᴏᴋᴇɴs &7ᴀɴᴅ sᴏᴍᴇ ᴍᴏɴᴇʏ.", "", " &7ᴛʜᴇ &bsᴇᴄᴏɴᴅ &7ᴡᴀʏ ɪs ᴛʜᴇ ᴀғᴋ ᴀʀᴇᴀ", " &7ᴜɴᴅᴇʀ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ: &e/ᴡᴀʀᴘ ᴀғᴋ", "", " &7You have: &a{TOKENS} Tokens"
+	set {Config::Update::Tokens::Slot1} to golden helmet named "&fAccess to the <##f6f330>/hat" with lore "", "&3ᴀғᴛᴇʀ ᴘᴜʀᴄʜᴀsɪɴɢ ʏᴏᴜ ᴡɪʟʟ ʀᴇᴄᴇɪᴠᴇ", "&3ᴀᴄᴄᴇss ᴛᴏ ᴜsᴇ ᴛʜɪs ᴄᴏᴍᴍᴀɴᴅ!", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>500 Tokens", "", "{BOTTOM}"
+	set {Config::Update::Tokens::Slot2} to cake named "&fAccess to the <##f6f330>/feed" with lore "", "&3ᴀғᴛᴇʀ ᴘᴜʀᴄʜᴀsɪɴɢ ʏᴏᴜ ᴡɪʟʟ ʀᴇᴄᴇɪᴠᴇ", "&3ᴀᴄᴄᴇss ᴛᴏ ᴜsᴇ ᴛʜɪs ᴄᴏᴍᴍᴀɴᴅ!", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>500 Tokens", "", "{BOTTOM}"
+	set {Config::Update::Tokens::Slot3} to tripwire hook with enchantment glint named "&fItem: &aNormal Key" with lore "", "&3ᴀғᴛᴇʀ ᴘᴜʀᴄʜᴀsɪɴɢ ʏᴏᴜ ᴡɪʟʟ", "&3ʀᴇᴄᴇɪᴠᴇ ᴇxᴀᴄᴛʟʏ ᴛʜɪs ɪᴛᴇᴍ!", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>250 Tokens", "", "{BOTTOM}"
+	set {Config::Update::Tokens::Slot4} to stick with enchantment glint named "&fItem: &bSellWand &7(100 Uses)" with lore "", "&3ᴀғᴛᴇʀ ᴘᴜʀᴄʜᴀsɪɴɢ ʏᴏᴜ ᴡɪʟʟ", "&3ʀᴇᴄᴇɪᴠᴇ ᴇxᴀᴄᴛʟʏ ᴛʜɪs ɪᴛᴇᴍ!", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>750 Tokens", "", "{BOTTOM}"
+	set {Config::Update::Tokens::Slot5} to {PetsEgg::Icon} named "&fItem: &aMagic Egg" with lore "", "&3ᴀғᴛᴇʀ ᴘᴜʀᴄʜᴀsɪɴɢ ʏᴏᴜ ᴡɪʟʟ", "&3ʀᴇᴄᴇɪᴠᴇ ᴇxᴀᴄᴛʟʏ ᴛʜɪs ɪᴛᴇᴍ!", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>4500 Tokens", "", "{BOTTOM}"
+	set {Config::Update::Tokens::Slot6} to elytra named "&fItem: &eElytra" with lore "", "&3ᴀғᴛᴇʀ ᴘᴜʀᴄʜᴀsɪɴɢ ʏᴏᴜ ᴡɪʟʟ", "&3ʀᴇᴄᴇɪᴠᴇ ᴇxᴀᴄᴛʟʏ ᴛʜɪs ɪᴛᴇᴍ!", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>550 Tokens", "", "{BOTTOM}"
+	set {Config::Update::Tokens::Slot7} to tripwire hook with enchantment glint named "&fItem: &dMagical Key" with lore "", "&3ᴀғᴛᴇʀ ᴘᴜʀᴄʜᴀsɪɴɢ ʏᴏᴜ ᴡɪʟʟ", "&3ʀᴇᴄᴇɪᴠᴇ ᴇxᴀᴄᴛʟʏ ᴛʜɪs ɪᴛᴇᴍ!", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>500 Tokens", "", "{BOTTOM}"
+	set {Config::Update::Tokens::Slot8} to feather named "&fAccess to the <##f6f330>/fly" with lore "", "&3ᴀғᴛᴇʀ ᴘᴜʀᴄʜᴀsɪɴɢ ʏᴏᴜ ᴡɪʟʟ ʀᴇᴄᴇɪᴠᴇ", "&3ᴀᴄᴄᴇss ᴛᴏ ᴜsᴇ ᴛʜɪs ᴄᴏᴍᴍᴀɴᴅ!", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>1500 Tokens", "", "{BOTTOM}"
+	set {Config::Update::Tokens::Slot9} to stick with enchantment glint named "&fItem: &bSellWand &7(250 Uses)" with lore "", "&3ᴀғᴛᴇʀ ᴘᴜʀᴄʜᴀsɪɴɢ ʏᴏᴜ ᴡɪʟʟ", "&3ʀᴇᴄᴇɪᴠᴇ ᴇxᴀᴄᴛʟʏ ᴛʜɪs ɪᴛᴇᴍ!", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>1200 Tokens", "", "{BOTTOM}"
+	set {Config::Update::Tokens::Slot10} to hay block named "&fMoney: &a500,000$" with lore "", "&3ᴀғᴛᴇʀ ᴘᴜʀᴄʜᴀsɪɴɢ ʏᴏᴜ ᴡɪʟʟ", "&3ʀᴇᴄᴇɪᴠᴇ ᴛʜɪs ᴀᴍᴏᴜɴᴛ ᴏғ ᴍᴏɴᴇʏ!", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>1500 Tokens", "", "{BOTTOM}"
+	set {Config::Update::Tokens::Slot11} to tripwire hook with enchantment glint named "&fItem: &6Legendary Key" with lore "", "&3ᴀғᴛᴇʀ ᴘᴜʀᴄʜᴀsɪɴɢ ʏᴏᴜ ᴡɪʟʟ", "&3ʀᴇᴄᴇɪᴠᴇ ᴇxᴀᴄᴛʟʏ ᴛʜɪs ɪᴛᴇᴍ!", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>750 Tokens", "", "{BOTTOM}"
+	set {Config::Update::Tokens::Slot12} to beacon named "&fItem: &dBeacon" with lore "", "&3ᴀғᴛᴇʀ ᴘᴜʀᴄʜᴀsɪɴɢ ʏᴏᴜ ᴡɪʟʟ", "&3ʀᴇᴄᴇɪᴠᴇ ᴇxᴀᴄᴛʟʏ ᴛʜɪs ɪᴛᴇᴍ!", "", " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>3500 Tokens", "", "{BOTTOM}"
+	set {Config::Update::NotEnoughTokens} to "&cYou don't have enough Tokens!"
+	set {Config::Update::TokensPurchased} to "&6&lShop &8» &7You purchased &b{ITEM} &7for &a{TOKENS} Tokens&7."
+	set {Config::Update::Tokens::TokensStore::Names::*} to "Normal Key", "SellWand (100 Uses)", "Magic Egg", "Elytra", "Magical Key", "SellWand (250 Uses)", "500,000$", "Legendary Key", "Beacon"
+	set {Config::Update::Tokens::TokensStore::PermsNames::*} to "Hat Command", "Feed Command", "Access to Fly"
+
+	send " &6• &aReloaded &6Update 2.0" to {ReloadPlayer}
+	wait 1 tick
+
+# --------[ Update 2.1 ]----------
+
+	set {Config::Global::ResourcePackLink} to "https://drive.google.com/uc?export=download&id=1XiUhYv8XoxTs6c_h_pc1liGrWQZdJ8ZZ"
+	set {Config::Global::ResourcePackLink-1_21_6} to  "https://drive.google.com/uc?export=download&id=1q0NtZdyH_DJBTa4H8TFmtk9M7QmjQfFB" # Pack without shaders folder
+
+	set {Config::Update21::ItemsAdderSupport} to false
+	
+	set {Config::Update21::RebirthPointsRew} to 3 # How much rebirth points should be given after reaching rebirth
+	
+	set {Config::GUIS::Glow::Default} to "&f"
+	set {Config::GUIS::Glow::ReqLevel::*} to "<##fcf932>☄ &fʀᴇǫᴜɪʀᴇᴍᴇɴᴛs: <##fcf932>{LEVEL} ʟᴇᴠᴇʟ", "", "&cYour level is too low!"
+	set {Config::GUIS::Glow::Selected} to "<##fcf932>Currently selected!"
+	set {Config::GUIS::Glow::Select} to "<##fcf932>Click here to select!"
+	set {Config::GUIS::Glow::Item} to "{COLOR}&lGlow &r{COLOR}Color"
+	set {Config::GUIS::Glow::ItemLore::*} to "&fᴄʟɪᴄᴋ ʜᴇʀᴇ ɪғ ʏᴏᴜ ᴡᴀɴᴛ ᴛʜᴇ", "&fɢʟᴏᴡ ᴛᴏ ʙᴇ ɪɴ ᴛʜɪs ᴄᴏʟᴏʀ"
+	set {Config::Glow::RequiredLevel} to "&cThis command is available after reaching Generator Level 50!"
+	
+	set {Config::Oneblock::TooLowLevel} to "&cYou need Level &l{LEVEL}&c to do this!"
+	set {Config::Oneblock::GlowInfo::*} to " <##00f418>&lGlow <##00f418>Settings", " <##00f418>/glow &etoggle &3- &7Toggle glow visibility", " <##00f418>/glow &ecolor &3- &7Change glow color"
+	set {Config::Oneblock::GlowEnabled} to "&aGlow has been successfully enabled!"
+	set {Config::Oneblock::GlowDisabled} to "&cGlow has been successfully disabled!"
+	set {Config::Oneblock::IncorrectUsage} to "&cThe command was used incorrectly!"
+
+	set {Data::Minion::Cobblestone::Name} to "Cobblestone"
+	set {Data::Minion::Slayer::Name} to "Slayer"
+	set {Data::Minion::Wheat::Name} to "Wheat"
+	set {Data::Minion::Carrot::Name} to "Carrot"
+	set {Data::Minion::Beetroot::Name} to "Beetroot"
+	set {Data::Minion::Potato::Name} to "Potato"
+	set {Data::Minion::NetherWart::CustomName} to "Nether Wart"
+	set {Data::Minion::Deepslate::Name} to "Deepslate"
+	wait 1 tick
+	
+	set {Config::Minions::Format::*} to "&fᴘʟᴀᴄᴇ ᴀ ᴍɪɴɪᴏɴ ᴏɴ ɪsʟᴀɴᴅ ᴛᴏ sᴛᴀʀᴛ", "&fᴡᴏʀᴋɪɴɢ ᴀɴᴅ ᴄᴏʟʟᴇᴄᴛɪɴɢ ɪᴛᴇᴍs!", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##fcf932>⏳ &fᴍɪɴɪᴏɴ sᴘᴇᴇᴅ: <##fcf932>{SPEED}s", " <##fcf932>★ &fᴍɴɪɴɪᴏɴ ᴛʏᴘᴇ: <##fcf932>{TYPE}"
+	set {Config::Minions::PlaceToActive} to "<##1ef91e>Place on ground to active!"
+	set {Config::Minions::LimitReached} to "<##ff4545>Limit reached! ({MAX}/{MAX})"
+	set {Config::Minions::WrongPlace1} to "<##ff4545>You can't put a Minion in the air!"
+	set {Config::Minions::WrongPlace2} to "<##ff4545>You can't place a minion this close to another one."
+	set {Config::Minions::Placed} to "<##8fff00>Minion &6&l{MINION}<##8fff00> has been placed!"
+	set {Config::Minions::NotYours} to "<##ff4545>This Minion belongs to {PLAYER}!"
+	set {Config::Minions::NothingToCollect} to "&cYou have nothing to collect!"
+	set {Config::Minions::Collected} to "<##8dfb00>Collected all Minion items!"
+	set {Config::Minions::Upgraded} to "&aMinion has been successfully upgraded!"
+	set {Config::Minions::Space} to "&cYou don't have enough space to pick up a Minion!"
+	wait 1 tick
+
+	set {Config::GUIS::Minions::Default} to "&f"
+	set {Config::GUIS::Minions::ExtraDrop} to " <##efc422>☄ &fᴇxᴛʀᴀ ᴅʀᴏᴘ: <##24fc2a>{FROM}%% → {TO}%%"
+	set {Config::GUIS::Minions::ExtraDropFull} to " <##efc422>☄ &fᴇxᴛʀᴀ ᴅʀᴏᴘ: <##24fc2a>{MAX}%%"
+	set {Config::GUIS::Minions::BetterDrop} to " <##fc5394>♦ &fʙᴇᴛᴛᴇʀ ᴅʀᴏᴘ: <##fc5394>x{FROM} → x{TO}"
+	set {Config::GUIS::Minions::BetterDropFull} to " <##fc5394>♦ &fʙᴇᴛᴛᴇʀ ᴅʀᴏᴘ: <##fc5394>x{MAX}"
+	wait 1 tick
+	set {Config::GUIS::Minions::FreeUpgrade} to "Free"
+	set {Config::GUIS::Minions::UpgradeCost::*} to "&fᴜᴘɢʀᴀᴅᴇ:", " <##24fc2a>$ &fᴄᴏsᴛ: <##24fc2a>{COST}", "", "&aClick here to upgrade!"
+	set {Config::GUIS::Minions::MaxLevel} to "<##fcf932>Maximum level reached!"
+	set {Config::GUIS::Minions::ClicktoUpgrade} to "&aClick here to upgrade!"
+	set {Config::GUIS::Minions::Requirements::*} to "", "&fʀᴇǫᴜɪʀᴇᴍᴇɴᴛs:", " &3•&7 Farmland block as the base", " &3•&7 Water near the farmland"
+	set {Config::GUIS::Minions::MinionLevel} to " <##24fc2a>★ &fᴍɪɴɪᴏɴ ʟᴇᴠᴇʟ: <##24fc2a>{LEVEL}"
+	set {Config::GUIS::Minions::ExtraSlots} to " <##fcf932>🔥 &fᴇxᴛʀᴀ sʟᴏᴛs: <##24fc2a>{LEVEL}"
+	set {Config::GUIS::Minions::Info1} to "&fᴄᴏʟʟᴇᴄᴛɪʙʟᴇ ʙʟᴏᴄᴋs:"
+	set {Config::GUIS::Minions::Info2::*} to "&7ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴀʙᴏᴜᴛ ᴛʜᴇ ʀᴇǫᴜɪʀᴇᴍᴇɴᴛs", "&7ᴀɴᴅ ʙʟᴏᴄᴋs ʏᴏᴜʀ ᴍɪɴɪᴏɴ ɢᴀɪɴs"
+	set {Config::GUIS::Minions::Info3} to "&fᴋɪʟʟᴇᴅ ᴍᴏʙs:"
+	set {Config::GUIS::Minions::Info4::*} to "&7ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴀʙᴏᴜᴛ ᴛʜᴇ ʀᴇǫᴜɪʀᴇᴍᴇɴᴛs", "&7ᴀɴᴅ ᴍᴏʙs ʏᴏᴜʀ ᴍɪɴɪᴏɴ ᴋɪʟʟs"
+	set {Config::GUIS::Minions::Killing::*} to " &3•&7 Monsters", " &3•&7 Animals"
+	set {Config::GUIS::Minions::Damage} to " <##fc5394>❤ &fᴅᴀᴍᴀɢᴇ: <##fc5394>{FROM} → {TO}"
+	set {Config::GUIS::Minions::DamageFull} to " <##fc5394>❤ &fᴅᴀᴍᴀɢᴇ: <##fc5394>{DAMAGE}"
+	set {Config::GUIS::Minions::Upgrade} to "<##8fff00>Upgrade"
+	set {Config::GUIS::Minions::UpgradeLore::*} to "&7ᴜᴘɢʀᴀᴅᴇ ʏᴏᴜʀ ᴍɪɴɪᴏɴ ᴛᴏ ᴜɴʟᴏᴄᴋ ᴇxᴛʀᴀ", "&7sʟᴏᴛs, ᴍᴏʀᴇ ᴅʀᴏᴘs ᴀɴᴅ ʙᴇᴛᴛᴇʀ ɪᴛᴇᴍs!", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:"
+	set {Config::GUIS::Minions::Informations} to "<##1ef91e>Informations"
+	set {Config::GUIS::Minions::Pickup} to gold nugget with custom model data 7000 named "<##8fff00>Pickup Minion" with lore "&7ᴘɪᴄᴋ ᴜᴘ ʏᴏᴜʀ ᴍɪɴɪᴏɴ ᴛᴏ ᴍᴏᴠᴇ", "&7ɪᴛ ᴛᴏ ᴀɴᴏᴛʜᴇʀ ʟᴏᴄᴀᴛɪᴏɴ", "", "&aClick here to pickup!"
+	set {Config::GUIS::Minions::SlotDisabled} to paper with custom model data 7009 named "&c&lMinion &r&cSlot Disabled" with lore "&7ᴛʜɪs ᴛʏᴘᴇ ᴏғ ᴍɪɴɪᴏɴ ᴅᴏᴇs ɴᴏᴛ", "&7ᴄᴏʟʟᴇᴄᴛ ᴀɴʏ ɪᴛᴇᴍs, sᴏ ɪᴛᴇᴍ", "&7sʟᴏᴛs ʜᴀᴠᴇ ʙᴇᴇɴ ᴅɪsᴀʙʟᴇᴅ!"
+	set {Config::GUIS::Minions::SlotLocked} to paper with custom model data 7009 named "&c&lMinion &r&cSlot Locked" with lore "&7ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪs sʟᴏᴛ, ʏᴏᴜ", "&7ғɪʀsᴛ ɴᴇᴇᴅ ᴛᴏ ᴜᴘɢʀᴀᴅᴇ ʏᴏᴜʀ", "&7ᴍɪɴɪᴏɴ ᴛᴏ ᴀ ʜɪɢʜᴇʀ ʟᴇᴠᴇʟ!", "", "&fʀᴇǫᴜɪʀᴇᴍᴇɴᴛs:", " <##f2f32d>☄ &fᴍɪɴɪᴏɴ ʟᴇᴠᴇʟ: <##f2f32d>{LEVEL}"
+	set {Config::GUIS::Minions::CollectNothing} to gold nugget with custom model data 7000 named "<##8fff00>Collect Items" with lore "&7ᴄᴏʟʟᴇᴄᴛ ᴛʜᴇ ɪᴛᴇᴍs ʏᴏᴜʀ ᴍɪɴɪᴏɴ ʜᴀs", "&7ɢᴀᴛʜᴇʀᴇᴅ ᴡʜɪʟᴇ ʏᴏᴜ ᴡᴇʀᴇ ᴏɴʟɪɴᴇ", "", "&cYou have nothing to collect!"
+	set {Config::GUIS::Minions::Collect} to gold nugget with custom model data 7000 named "<##8fff00>Collect Items" with lore "&7ᴄᴏʟʟᴇᴄᴛ ᴛʜᴇ ɪᴛᴇᴍs ʏᴏᴜʀ ᴍɪɴɪᴏɴ ʜᴀs", "&7ɢᴀᴛʜᴇʀᴇᴅ ᴡʜɪʟᴇ ʏᴏᴜ ᴡᴇʀᴇ ᴏɴʟɪɴᴇ", "", "&fᴄᴏʟʟᴇᴄᴛᴇᴅ:"
+	set {Config::GUIS::Minions::CollectInfo} to "&aClick here to collect!"
+	wait 1 tick
+
+	set {Config::GUIS::MinionsList::Default} to "&f"
+	set {Config::GUIS::MinionsList::SlotLocked} to paper with custom model data 7009 named "&c&lMinion &r&cSlot Locked" with lore "&7ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪs sʟᴏᴛ, ʏᴏᴜ", "&7ɴᴇᴇᴅ ᴛᴏ ᴜᴘɢʀᴀᴅᴇ ᴛʜᴇ ᴍᴀxɪᴍᴜᴍ", "&7ᴀᴍᴏᴜɴᴛ ᴏғ ᴍɪɴɪᴏɴs ᴏɴ ɪsʟᴀɴᴅ!"
+	set {Config::GUIS::MinionsList::Location} to "&fʟᴏᴄᴀᴛɪᴏɴ: <##efc422>{X}, {Y}, {Z}"
+	
+	set {Config::BossbarStats::LoadingPack::*} to     "<##dedb24>&lResource pack is loading!", "<##80fbc6>Your resource pack will be loaded soon..."
+
+	set {Config::Dungeons::HologramInfo::*} to "[ᴄᴏᴍᴇ ʙᴀᴄᴋ ᴀᴛ{DATE}]", "[ᴅᴜɴɢᴇᴏɴs ᴀʀᴇ ᴏᴘᴇɴ!]"
+	set {Config::Update21::TabInfoNone} to "None"
+
+	set {Config::Update21::JobName::Miner} to "Miner"
+	set {Config::Update21::JobName::Builder} to "Builder"
+	set {Config::Update21::JobName::Farmer} to "Farmer"
+	set {Config::Update21::JobName::Lumberjack} to "Lumberjack"
+	set {Config::Update21::JobName::Crafter} to "Crafter"
+	set {Config::Update21::JobName::Fisherman} to "Fisherman"
+	set {Config::Update21::JobName::Hunter} to "Hunter"
+	set {Config::Update21::JobName::Enchanter} to "Enchanter"
+	set {Config::Update21::JobName::Alchemist} to "Alchemist"
+	set {Config::Update21::JobsLevelup} to " <##f7f428>&l{JOB} Level Up!"
+	set {Config::Update21::JobsLevelupInfo} to " <##80fbc6>Congratulations! You've reached {JOB} &lLevel {LEVEL}<##80fbc6>!"
+	set {Config::Update21::JobsLevelupInfo2} to "<##82ffc9>Reached <##1ef91e>&l{JOB} <##82ffc9>Level <##1ef91e>&l{LEVEL}<##82ffc9>!   "
+	set {Config::Update21::JobRewards} to " <##80fbc6>Rewards:"
+	set {Config::Update21::JobRewardsMoney} to "  <##efc422>○ <##fcd52a>{AMOUNT} Money"
+	set {Config::Update21::JobCoinsMulti} to "  <##efc422>○ <##fcd52a>Coins Multiplier x{MULTI}"
+	wait 1 tick
+	
+	set {Config::Update21::JobLeft} to "&aYou left the &6&l{JOB}&a job!"
+	set {Config::Update21::JobLocked} to "&cThis job is locked!"
+	set {Config::Update21::AlreadyJob} to "&cYou are already working as a {JOB}!"
+	set {Config::Update21::JobDelay} to "&cWait {SECONDS} seconds before changing job!"
+	set {Config::Update21::JobSelected} to "&aThe job &6&l{JOB}&a has been selected!"
+	set {Config::Update21::CantUseCommand} to "&cYou can't use this command!"
+
+	set {Config::GUIS::Jobs::Default} to "&f"
+	set {Config::GUIS::Jobs::NoJobGUIName} to "&f"
+	set {Config::GUIS::Jobs::NoJobGUIBedrock} to "&8Select Job"
+	set {Config::GUIS::Jobs::NoJob} to structure void named "&cYou don't have a job!" with lore "", "&7You currently do not have a job!", "&7Select one of the available jobs", "&7at the top of the menu"
+	set {Config::GUIS::Jobs::NextPage} to gold nugget with custom model data 7000 named "&aPrevious page"
+	set {Config::GUIS::Jobs::PrevPage} to gold nugget with custom model data 7000 named "&aNext page"
+	wait 1 tick
+	
+	set {Config::GUIS::Jobs::Close} to gold nugget with custom model data 7000 named "&cClose" with lore "", "&fɪғ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴄʟᴏsᴇ ᴛʜɪs", "&fᴍᴇɴᴜ ᴊᴜsᴛ ᴄʟɪᴄᴋ ᴛʜɪs ʙᴜᴛᴛᴏɴ", "", "<##fcf932>Click here to close!"
+	set {Config::GUIS::Jobs::Leave} to gold nugget with custom model data 7000 named "&6Leave" with lore "", "&fʏᴏᴜ ᴄᴀɴ ʟᴇᴀᴠᴇ ʏᴏᴜʀ ᴡᴏʀᴋ ᴀᴛ ᴀɴʏ", "&fᴛɪᴍᴇ ʙʏ ᴄʟɪᴄᴋɪɴɢ ᴛʜɪs ʙᴜᴛᴛᴏɴ", "", "<##fcf932>Click here to leave!"
+	set {Config::GUIS::Jobs::Builder::*} to "Building"
+	set {Config::GUIS::Jobs::Crafter::*} to "Crafting items", "Smelting items"
+	set {Config::GUIS::Jobs::Hunter::*} to "Killing mobs"
+	set {Config::GUIS::Jobs::Miner::*} to "Mining in Cave"
+	set {Config::GUIS::Jobs::Lumberjack::*} to "Cutting down trees", "Plating trees"
+	set {Config::GUIS::Jobs::Fisherman::*} to "Fishing"
+	set {Config::GUIS::Jobs::Enchanter::*} to "Enchanting items"
+	set {Config::GUIS::Jobs::Alchemist::*} to "Brewing potions"
+	set {Config::GUIS::Jobs::Farmer::*} to "Planting seeds", "Breeding animals"
+	set {Config::GUIS::Jobs::SelectJob} to "<##fceb00>Click to select a {JOB} job!"
+	set {Config::GUIS::Jobs::SelectedJob} to "<##fceb00>This job is currently selected!"
+	set {Config::GUIS::Jobs::JobName} to "<##00cafc>{JOB}"
+	set {Config::GUIS::Jobs::JobLore::*} to "", "&fsᴛᴀᴛɪsᴛɪᴄs:", " <##efea30>🔥 &fʏᴏᴜʀ ʟᴇᴠᴇʟ: <##efea30>{LEVEL}", " <##efea30>⛏ &fᴘʀᴏɢʀᴇss: <##efea30>{EXP}/{REQ} xp", "", "&fʏᴏᴜ ᴇᴀʀɴ ғᴏʀ:"
+	set {Config::GUIS::Jobs::JobLocked} to "&c{JOB}"
+	set {Config::GUIS::Jobs::JobLockedLore::*} to "", "&7This job is locked, reach the", "&7required level to unlock it!", "", "&fʀᴇǫᴜɪʀᴇᴍᴇɴᴛs:", " <##ece72f>★ &fʟᴇᴠᴇʟ: <##ece72f>{LEVEL}", "", "&cThis job is locked!"
+	set {Config::GUIS::Jobs::CurrentJob} to "<##24fc2a>{JOB}"
+	set {Config::GUIS::Jobs::CurrentJobLore::*} to "", "&fsᴛᴀᴛɪsᴛɪᴄs:", " <##efea30>🔥 &fʏᴏᴜʀ ʟᴇᴠᴇʟ: <##efea30>{LEVEL}", " <##efea30>⛏ &fᴘʀᴏɢʀᴇss: <##efea30>{EXP}/{REQ} xp", " <##efea30>$ &fᴍᴜʟᴛɪᴘʟɪᴇʀ: <##efea30>x{MULTI}", "", "&7Carry out your work to receive", "&7rewards in the form of money!"
+	set {Config::GUIS::Jobs::RewardName} to "<##24fc2a>&lLevel {LEVEL} Reward"
+	set {Config::GUIS::Jobs::RewardLore::*} to "&8{JOB} Level Rewards", "", "&7The reward for reaching {JOB}", "&7Level {LEVEL} has been claimed!", "", "&fʀᴇᴡᴀʀᴅs:", " <##efea30>$ &fᴍᴏɴᴇʏ: <##efea30>{MONEY}$", "", "<##24fc2a>ʀᴇᴡᴀʀᴅ ᴀᴜᴛᴏᴍᴀᴛɪᴄᴀʟʟʏ ᴄʟᴀɪᴍᴇᴅ!"
+	set {Config::GUIS::Jobs::RewardLockName} to "&c&lLevel {LEVEL} Reward"
+	set {Config::GUIS::Jobs::RewardLockLore::*} to "&8{JOB} Level Rewards", "", "&7Earn this reward by reaching", "&7{JOB} Job Level {LEVEL}!", "", "&fʀᴇᴡᴀʀᴅs:", " <##efea30>$ &fᴍᴏɴᴇʏ: <##efea30>{MONEY}$", "", "&cThis reward is locked!"
+	wait 1 tick
+
+	set {Config::Update21::MinionSkin::Name} to "<##8dfc00>&l{SKIN_NAME} <##8dfc00>Skin"
+	set {Config::Update21::MinionSkin::Lore::*} to "&fᴡʜɪʟᴇ ʜᴏʟᴅɪɴɢ ᴛʜɪs sᴋɪɴ, ʀɪɢʜᴛ-ᴄʟɪᴄᴋ", "&fᴏɴ ᴛʜᴇ ᴍɪɴɪᴏɴ ᴛᴏ ᴇǫᴜɪᴘ ɪᴛ!", "", " <##f9f631>★ &fsᴋɪɴ: <##f9f631>{SKIN_NAME}", "", "<##1ef61e>Right click on minion!"
+	set {Config::Update21::MinionSkin::Applied} to "&aSkin &6&l{SKIN}&a successfully applied!"
+	set {Config::Update21::MinionSkin::Error} to "&cThis Minion already has this skin!"
+
+	set {CustomItems::MagicHoe} to diamond hoe with enchantment glint named "<##fceb3e>★ ᴍᴀɢɪᴄ ʜᴏᴇ 3x3 ★" with lore "", "&fᴛʜɪs ʜᴏᴇ ᴀʟʟᴏᴡs ʏᴏᴜ ᴛᴏ ᴄᴏʟʟᴇᴄᴛ", "&fᴀʟʟ ᴄʀᴏᴘs ɪɴ ᴀ 3x3 ᴀʀᴇᴀ", "", "&fsᴛᴀᴛɪsᴛɪᴄs:", " <##FF00FF>☄ &fʀᴀᴅɪᴜs: <##FF00FF>3x3", "", "<##fdd224>Left click to use!"
+	set {CustomItems::MagicBoneMeal} to bone meal with enchantment glint named "<##fceb3e>★ ʙᴏɴᴇ ᴍᴇᴀʟ 3x3 ★" with lore "", "&fᴛʜɪs ʜᴏᴇ ᴀʟʟᴏᴡs ʏᴏᴜ ᴛᴏ ʙᴏɴᴇ ᴍᴇᴀʟ", "&fᴄʀᴏᴘs ɪɴ ᴀ 3x3 ᴀʀᴇᴀ", "", "&fsᴛᴀᴛɪsᴛɪᴄs:", " <##FF00FF>☄ &fʀᴀᴅɪᴜs: <##FF00FF>3x3", "", "<##fdd224>Right click to use!"
+	set {Config::CustomItems::WaitBeforeNext} to "&cPlease wait {SEC} seconds before next use!"
+	set {Config::CustomItems::FullCrops} to "&cUse this hoe for fully grown crops!"
+	set {Config::CustomItems::UnripeCrops} to "&cUse this bone meal for unripe crops!"
+	
+	set {Config::Cinematic::Welcome::1::1::*} to "<##1ef91e>&lWelcome %%player%%!", "<##82ffc9>Say Hi to OneBlock!"                     and "3 seconds", "5 ticks", "5 ticks", "1 second"
+	set {Config::Cinematic::Welcome::1::2::*} to "<##1ef91e>&lLet us show you around!", "<##82ffc9>It will only take a moment :)"                     and "3 seconds", "5 ticks", "5 ticks", "4.5 second"
+	set {Config::Cinematic::Welcome::1::3::*} to "{ANIMATION}"                                                         and "", "0 seconds", "0 ticks", "0 ticks", "8 second"
+	
+	set {Config::Cinematic::Welcome::2::1::*} to "<##1ef91e>&lCrates", "<##82ffc9>Here you can use the obtained keys"                     and "3 seconds", "5 ticks", "5 ticks", "1 second"
+	set {Config::Cinematic::Welcome::2::2::*} to "{ANIMATION}"                                                         and "", "0 seconds", "0 ticks", "0 ticks", "5 second"
+	
+	set {Config::Cinematic::Welcome::3::1::*} to "<##1ef91e>&lUpgrades", "<##82ffc9>Check available island upgrades!"                     and "3 seconds", "5 ticks", "5 ticks", "1 second"
+	set {Config::Cinematic::Welcome::3::2::*} to "{ANIMATION}"                                                         and "", "0 seconds", "0 ticks", "0 ticks", "5 second"
+	
+	set {Config::Cinematic::Welcome::4::1::*} to "<##1ef91e>&lAFK Area", "<##82ffc9>Do nothing and get rewards!"                     and "3 seconds", "5 ticks", "5 ticks", "1 second"
+	set {Config::Cinematic::Welcome::4::2::*} to "{ANIMATION}"             	and "", "0 seconds", "0 ticks", "0 ticks", "5 second"
+
+	set {Config::Cinematic::Welcome::5::1::*} to "<##1ef91e>&lDungeons", "<##82ffc9>Try to defeat Dungeon boss every day!"                     and "3 seconds", "5 ticks", "5 ticks", "1 second"
+	set {Config::Cinematic::Welcome::5::2::*} to "{ANIMATION}"                                                         and "", "0 seconds", "0 ticks", "0 ticks", "5.2 second"
+
+	set {Config::Cinematic::Welcome::6::1::*} to "<##1ef91e>&lThats all", "<##82ffc9>Lets go create your island!"                     and "3 seconds", "5 ticks", "5 ticks", "1.3 second"
+	set {Config::Cinematic::Welcome::6::2::*} to "{ANIMATION}"                                                         and "", "0 seconds", "0 ticks", "0 ticks", "5.4 second"
+
+	wait 1 tick
+
+	set {Config::Update21::Daily::Default} to "&f"
+	set {Config::Update21::Daily::Bedrock} to "&8Daily Rewards"
+	set {Config::Update21::Daily::RewardName} to   "<##f9f631>Reward &l{DAY}"
+	set {Config::Update21::Daily::Desc::*} to "", "&7ᴄᴏʟʟᴇᴄᴛ ʀᴇᴡᴀʀᴅs ᴇᴠᴇʀʏ", "&7ᴅᴀʏ ᴀɴᴅ ɢᴇᴛ ᴄʀᴀᴛᴇ ᴋᴇʏs!", "", "&fʀᴇᴡᴀʀᴅs:", "{REWARDS}", "", "{BOTTOM}"
+	set {Config::Update21::Daily::Now} to "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴄʟᴀɪᴍ!"
+	set {Config::Update21::Daily::Tomorrow} to "&cᴄᴏʟʟᴇᴄᴛ ᴛʜɪs ʀᴇᴡᴀʀᴅ ᴛᴏᴍᴏʀʀᴏᴡ!"
+	set {Config::Update21::Daily::PreviousFirst} to "&cɢᴇᴛ ʏᴏᴜʀ ᴘʀᴇᴠɪᴏᴜs ʀᴇᴡᴀʀᴅs ғɪʀsᴛ!"
+	set {Config::Update21::Daily::AlreadyClaimed} to "&cʏᴏᴜ'ᴠᴇ ᴀʟʀᴇᴀᴅʏ ᴄʟᴀɪᴍᴇᴅ ᴛʜɪs ʀᴇᴡᴀʀᴅ!"
+	set {Config::Update21::Daily::KeyLore} to " <##1ef61e>★ &fx{NUMBER} &b🔱 {KEYNAME} &b🔱"
+	set {Config::Update21::Daily::KeysSequence::*} to "1:Common", "2:Common", "3:Common", "1:Magical", "2:Magical", "1:Legendary", "1:Oneblock"
+	
+	set {Config::Update21::Daily::Key::Common} to "<##28b6fc>&lᴄᴏᴍᴍᴏɴ ᴋᴇʏ"
+	set {Config::Update21::Daily::Key::Magical} to "<##fc37ec>&lᴍᴀɢɪᴄᴀʟ ᴋᴇʏ"
+	set {Config::Update21::Daily::Key::Legendary} to "<##ebb011>&lʟᴇɢᴇɴᴅᴀʀʏ ᴋᴇʏ"
+	set {Config::Update21::Daily::Key::Oneblock} to "<##f9e422>&lᴏɴᴇʙʟᴏᴄᴋ ᴋᴇʏ"
+	set {Config::Update21::ClaimedReward} to   "&aClaimed reward for day &6&l{DAY}&a!"
+	set {Config::Update21::CannotClaimNow} to  "&4❌ &cYou cannot claim this reward now!"
+	wait 1 tick
+
+	set {Config::Update21::SkinPurchased} to "&aSkin successfully purchased!"
+	set {Config::Update21::SkinReset} to "&aSkins successfully reset!"
+	set {Config::Update21::NoSkin} to "&cThis item has no skin!"
+	set {Config::Update21::SkinAlready} to "&cThis skin is already selected!"
+	set {Config::Update21::SkinCooldown} to "&cPlease wait a moment before changing skin!"
+	set {Config::Update21::SkinSelected} to "&aSkin selected successfully!"
+	set {Config::Update21::CantApplySkin} to "&cYou can't apply this skin to this tool!"
+
+	set {Config::Update21::AFK::Default} to "&f"
+	set {Config::Update21::AFK::Bedrock} to "&8AFK"
+	set {Config::Update21::AFK::Prefixes::*} to "ᴍᴏɴᴇʏ", "ᴛᴏᴋᴇɴs", "ᴋᴇʏs"
+	set {Config::Update21::AFK::AFKArea} to clock named "<##fffc33>&lAFK <##fffc33>Area" with lore "", "&fᴛʜᴇ ᴀғᴋ ᴀʀᴇᴀ ɪs ᴀ ᴘʟᴀᴄᴇ ᴡʜᴇʀᴇ ʏᴏᴜ", "&fᴄᴀɴ sᴛᴀʏ ᴡʜᴇɴ ʏᴏᴜ ʜᴀᴠᴇ ɴᴏᴛʜɪɴɢ ᴛᴏ", "&fᴅᴏ, ʙᴜᴛ sᴛɪʟʟ ᴡᴀɴᴛ ᴛᴏ ɢᴀɪɴ ʀᴇᴡᴀʀᴅs.", "", "&fʙʏ sᴛᴀɴᴅɪɴɢ sᴛɪʟʟ ɪɴ ᴀ ᴅᴇsɪɢɴᴀᴛᴇᴅ", "&fʀᴇɢɪᴏɴ ᴏғ ᴛʜᴇ sᴘᴀᴡɴ, ʏᴏᴜ ʀᴇᴄᴇɪᴠᴇ", "&fʀᴇᴡᴀʀᴅs ᴇᴠᴇʀʏ 10 ᴍɪɴᴜᴛᴇs!", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##f2c622>⌚ &fᴛᴏᴛᴀʟ ᴀғᴋ ᴛɪᴍᴇ: <##f2c622>{TOTAL}"
+	set {Config::Update21::AFK::Rewards} to "<##24ff2b>&lRewards"
+	set {Config::Update21::AFK::RewardsLore::*} to "", "&fᴀɴʏ ʀᴇᴡᴀʀᴅ ʏᴏᴜ ɢᴇᴛ ғʀᴏᴍ ᴛʜᴇ ᴀғᴋ ᴢᴏɴᴇ", "&fᴡɪʟʟ ɢᴏ ᴛᴏ ᴛʜɪs ᴍᴇɴᴜ. ʏᴏᴜ ᴄᴀɴ ᴇᴀsɪʟʏ", "&fᴄʟᴀɪᴍ ᴛʜᴇᴍ ʙʏ ᴄʟɪᴄᴋɪɴɢ ᴛʜᴇ ᴄʟᴀɪᴍ ʙᴜᴛᴛᴏɴ", "", "&fʀᴇᴡᴀʀᴅs:"
+	set {Config::Update21::AFK::Informations} to paper with custom model data 7008 named "<##24ff2b>&lInformations" with lore "", "&fᴛʜᴇ ʙᴇᴛᴛᴇʀ ʀᴀɴᴋ ʏᴏᴜ ʜᴀᴠᴇ, ᴛʜᴇ ɢʀᴇᴀᴛᴇʀ", "&fʏᴏᴜʀ ᴄʜᴀɴᴄᴇs ᴏғ ʀᴇᴄᴇɪᴠɪɴɢ ᴀ ʀᴇᴡᴀʀᴅ!", "", "&fsᴛᴀᴛɪsᴛɪᴄs:", " <##24ff2b>○ &fᴍᴏɴᴇʏ: <##24ff2b>{MONEY}%% &7(250-750)", " <##24ff2b>○ &fᴛᴏᴋᴇɴs: <##24ff2b>{TOKENS}%% &7(5-15)", " <##24ff2b>○ &fᴋᴇʏs: <##24ff2b>{KEYS}%% &7(x1)", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##ffd82b>★ &fʏᴏᴜʀ ʀᴀɴᴋ: <##ffd82b>{RANK}"
+	set {Config::Update21::AFK::Rew} to "<##24ff2b>&l{TYPE} <##24ff2b>Reward &7({PREFIX})"
+	set {Config::Update21::AFK::RewLore::*} to "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##ffd82b>☄ &fᴀᴍᴏᴜɴᴛ: <##ffd82b>{PREFIX}", "", "&fᴛᴏ ᴄᴏʟʟᴇᴄᴛ ᴛʜɪs ᴘʀɪᴢᴇ ᴄʟɪᴄᴋ", "&fᴏɴ ᴛʜᴇ ʙᴜᴛᴛᴏɴ ʙᴇʟᴏᴡ"
+	set {Config::Update21::AFK::ClaimName} to "<##24ff2b>Claim"
+	set {Config::Update21::AFK::ClaimLore::*} to "", "&fᴄᴏʟʟᴇᴄᴛ ᴛʜᴇ ʀᴇᴡᴀʀᴅs ʏᴏᴜ", "&fᴇᴀʀɴᴇᴅ ᴡʜɪʟᴇ ɪɴ ᴛʜᴇ ᴀғᴋ ᴢᴏɴᴇ", "", "&fʀᴇᴡᴀʀᴅs:"
+	set {Config::Update21::AFK::ClaimLore2::*} to "", "<##ffd82b>Click here to claim!"
+	wait 1 tick
+	
+	set {Config::Update21::AFKBossbar} to "<##00fc08>ᴀғᴋ ʀᴇᴡᴀʀᴅs &fwill be drawn in: &e{TIME}"
+	set {Config::Update21::AFKArea} to "<##fc1978>⌚ &3| <##00fc08>ʏᴏᴜ ᴀʀᴇ ᴀғᴋ &3| <##fc1978>⌚"
+	set {Config::Update21::AFKArea2} to "<##fcb900>Prize draw in: <##fc1978>{TIME}"
+	set {Config::Update21::AFKDrawn} to "&aThe prizes have been drawn!"
+	
+	set {Config::Update21::AFKRewClaimed} to "&aAll prizes have been claimed!"
+	set {Config::Update21::NothingToClaim} to "&cYou have nothing to claim!"
+
+	set {Config::Structure::WrongWorld} to "&cYou are not in the right world to do that!"
+	set {Config::Structure::SomeElse} to "&cSomeone else is currently using bank!"
+	set {Config::Structure::NoIsland} to "&cYou don't own an island!"
+	
+	set {Config::Structure::SmallAmount} to "&cYou can't withdraw such a small amount!"
+	set {Config::Structure::SmallAmount2} to "&cYou can't deposit such a small amount!"
+	wait 1 tick
+	
+	set {Config::Structure::CustomDeposit::*} to "<##1ef91e>&lDeposit", "&aEnter amount on chat"
+	set {Config::Structure::EndOfTime} to "&cThe time to deposit money into the bank has passed!"
+	
+	set {Config::Structure::CustomWithdraw::*} to "<##1ef91e>&lWithdraw", "&aEnter amount on chat"
+	set {Config::Structure::EndOfTime2} to "&cThe time to withdraw money from the bank has passed!"
+
+	set {Config::GUIS::Bank::Default} to "&f{PAGEUNICODE}"
+	set {Config::GUIS::Bank::DefaultChecks} to "&f"
+	set {Config::GUIS::Bank::IslandBank} to "<##1ef91e>&lIsland <##1ef91e>Bank"
+	set {Config::GUIS::Bank::IslandBankLore::*} to "", "&fᴀᴛ ᴛʜᴇ ɪsʟᴀɴᴅ ʙᴀɴᴋ, ʏᴏᴜ ᴄᴀɴ ᴅᴇᴘᴏsɪᴛ", "&fʏᴏᴜʀ ᴍᴏɴᴇʏ ᴀɴᴅ sᴛᴏʀᴇ ᴠᴀʟᴜᴀʙʟᴇ ɪᴛᴇᴍs", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##fcf932>$ &fʙᴀɴᴋ ʙᴀʟᴀɴᴄᴇ: <##fcf932>{BALANCE}", " <##efc422>☄ &fʙᴀɴᴋ ɪᴛᴇᴍs: <##efc422>{ITEMS}", "", "&fsᴛᴀᴛɪsᴛɪᴄs:", " <##1ef91e>★ &fɢᴇɴᴇʀᴀᴛᴏʀ ʟᴇᴠᴇʟ: <##1ef91e>{LEVEL}"
+	set {Config::GUIS::Bank::SlotLocked} to paper with custom model data 7009 named "&c&lBank &r&cSlot Locked" with lore "&7ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪs sʟᴏᴛ, ʏᴏᴜ", "&7ғɪʀsᴛ ɴᴇᴇᴅ ᴛᴏ ʀᴇᴀᴄʜ ᴛʜᴇ", "&7ᴀᴘᴘʀᴏᴘʀɪᴀᴛᴇ ɢᴇɴᴇʀᴀᴛᴏʀ ʟᴇᴠᴇʟ!", "", "&fʀᴇǫᴜɪʀᴇᴍᴇɴᴛs:", " <##f2f32d>☄ &fɢᴇɴᴇʀᴀᴛᴏʀ ʟᴇᴠᴇʟ: <##f2f32d>{LEVEL}"
+	set {Config::GUIS::Bank::IsBankInfo2} to paper with custom model data 7007 named "<##1ef91e>Island &lBank" with lore "", "&fᴛʜᴇ ɪsʟᴀɴᴅ ʙᴀɴᴋ ɪs ᴀ ᴘʟᴀᴄᴇ ᴡʜᴇʀᴇ", "&fʏᴏᴜ ᴄᴀɴ sᴀғᴇʟʏ sᴛᴏʀᴇ ʏᴏᴜʀ ᴍᴏɴᴇʏ", "&fᴀɴᴅ ᴜsᴇ ɪᴛ ᴛᴏ ᴜᴘɢʀᴀᴅᴇ ʏᴏᴜʀ ɪsʟᴀɴᴅ", "", "&fᴛʜᴇ ʜɪɢʜᴇʀ ʏᴏᴜʀ ɢᴇɴᴇʀᴀᴛᴏʀ ʟᴇᴠᴇʟ, ᴛʜᴇ", "&fᴍᴏʀᴇ ɪᴛᴇᴍs ʏᴏᴜ ᴄᴀɴ sᴛᴏʀᴇ ɪɴ ʙᴀɴᴋ", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##fcf932>🔥 &fʙᴀɴᴋ ʟᴇᴠᴇʟ: <##fcf932>{LEVEL}"
+	set {Config::GUIS::Bank::BankUpgrades} to paper with custom model data 7008 named "<##fcf932>Upgrades" with lore "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴ ᴀʙᴏᴜᴛ ᴛʜᴇ ʟᴇᴠᴇʟ ᴀɴᴅ", "&fᴜᴘɢʀᴀᴅᴇs ᴏғ ʏᴏᴜʀ ɪsʟᴀɴᴅ ʙᴀɴᴋ", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##1ef91e>🔥 &fʙᴀɴᴋ ʟᴇᴠᴇʟ: <##1ef91e>{LEVEL}", " <##fcf932>☄ &fᴇxᴛʀᴀ sʟᴏᴛs: <##fcf932>{SLOTS}", " <##efc422>⛏ &fʙᴀɴᴋ ɪᴛᴇᴍs: <##efc422>{ITEMS}"
+	set {Config::GUIS::Bank::Deposit} to gold nugget with custom model data 7000 named "<##24fc2a>Deposit" with lore "", "&fᴅᴇᴘᴏsɪᴛ ᴍᴏɴᴇʏ ɪɴᴛᴏ ᴛʜᴇ ɪsʟᴀɴᴅ", "&fʙᴀɴᴋ ʙʏ ᴄʟɪᴄᴋɪɴɢ ᴛʜɪs ʙᴜᴛᴛᴏɴ", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##24fc2a>$ &fʏᴏᴜʀ ʙᴀʟᴀɴᴄᴇ: <##24fc2a>{BAL}", "", "&aClick here to deposit!"
+	set {Config::GUIS::Bank::Withdraw} to gold nugget with custom model data 7000 named "<##efc422>Withdraw" with lore "", "&fᴡɪᴛʜᴅʀᴀᴡ ᴍᴏɴᴇʏ ғʀᴏᴍ ᴛʜᴇ ɪsʟᴀɴᴅ", "&fʙᴀɴᴋ ʙʏ ᴄʟɪᴄᴋɪɴɢ ᴛʜɪs ʙᴜᴛᴛᴏɴ", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##24fc2a>$ &fʙᴀɴᴋ ʙᴀʟᴀɴᴄᴇ: <##24fc2a>{BALANCE}", "", "&aClick here to deposit!"
+	wait 1 tick
+
+	set {Config::GUIS::BankWithdraw::Default} to "&f"
+	set {Config::GUIS::BankWithdraw::Slots} to "<##efc422>Withdraw &l{PERCENT}%%"
+	set {Config::GUIS::BankWithdraw::SlotsLore::*} to "", "&fᴡɪᴛʜᴅʀᴀᴡ {PERCENT}%% ᴏғ ᴛʜᴇ ᴍᴏɴᴇʏ", "&fғʀᴏᴍ ᴛʜᴇ ʙᴀɴᴋ ᴛᴏ ʏᴏᴜʀsᴇʟғ", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##1ef91e>$ &fᴀᴍᴏᴜɴᴛ: <##1ef91e>{MONEY}$", "", "&aClick here to withdraw!"
+	set {Config::GUIS::BankWithdraw::Back} to gold nugget with custom model data 7000 named "&cBack" with lore "", "&fɪғ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ɢᴏ ʙᴀᴄᴋ ᴛᴏ ᴛʜᴇ", "&fᴍᴀɪɴ ʙᴀɴᴋ ᴍᴇɴᴜ, ᴄʟɪᴄᴋ ʜᴇʀᴇ", "", "<##fcf932>Click here to go back!"
+	set {Config::GUIS::BankWithdraw::CustomWithdraw} to gold nugget with custom model data 7000 named "<##efc422>Custom Withdraw" with lore "", "&fɪғ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴡɪᴛʜᴅʀᴀᴡ ᴀ sᴇʟᴇᴄᴛᴇᴅ", "&fᴀᴍᴏᴜɴᴛ ᴏғ ᴍᴏɴᴇʏ, ᴄʟɪᴄᴋ ʜᴇʀᴇ", "", " <##1ef91e>$ &fᴀᴠᴀɪʟᴀʙʟᴇ: <##1ef91e>{BALANCE}$", "", "<##fcf932>Click here to withdraw!"
+
+	set {Config::GUIS::BankDeposit::Default} to "&f"
+	set {Config::GUIS::BankDeposit::Slots} to "<##efc422>Deposit &l{PERCENT}%%"
+	set {Config::GUIS::BankDeposit::SlotsLore::*} to "", "&fᴅᴇᴘᴏsɪᴛ {PERCENT}%% ᴏғ ʏᴏᴜʀ ᴍᴏɴᴇʏ", "&fɪɴᴛᴏ ᴛʜᴇ ɪsʟᴀɴᴅ ʙᴀɴᴋ", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##1ef91e>$ &fᴀᴍᴏᴜɴᴛ: <##1ef91e>{MONEY}$", "", "&aClick here to deposit!"
+	set {Config::GUIS::BankDeposit::Back} to gold nugget with custom model data 7000 named "&cBack" with lore "", "&fɪғ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ɢᴏ ʙᴀᴄᴋ ᴛᴏ ᴛʜᴇ", "&fᴍᴀɪɴ ʙᴀɴᴋ ᴍᴇɴᴜ, ᴄʟɪᴄᴋ ʜᴇʀᴇ", "", "<##fcf932>Click here to go back!"
+	set {Config::GUIS::BankDeposit::CustomDeposit} to gold nugget with custom model data 7000 named "<##24fc2a>Custom Deposit" with lore "", "&fɪғ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴅᴇᴘᴏsɪᴛ ᴀ sᴇʟᴇᴄᴛᴇᴅ", "&fᴀᴍᴏᴜɴᴛ ᴏғ ᴍᴏɴᴇʏ, ᴄʟɪᴄᴋ ʜᴇʀᴇ", "", " <##1ef91e>$ &fᴀᴠᴀɪʟᴀʙʟᴇ: <##1ef91e>{MONEY}$", "", "<##fcf932>Click here to deposit!"
+	wait 1 tick
+
+	set {Config::Update21::CoinflipNumber} to "&cThe number you entered is not valid!"
+	set {Config::Update21::CoinflipMinimum} to "&cThe minimum amount of Coins is 1000!"
+	set {Config::Update21::CoinflipMax} to "&cThe maximum amount of Coins is 2,000,000,000!"
+	set {Config::Update21::CoinflipAlready} to "&cYou already have a Coinflip created!"
+	set {Config::Update21::CoinflipCreated} to "&aCoinflip has been successfully created!"
+	set {Config::Update21::CantType} to "&cYou can't type command right now!"
+	
+	set {Config::Update21::CoinFlipInfo::*} to " <##fbf832>&lCreate <##fbf832>Coinflip", " <##eeeb27>To create a coinflip type the command:", "  <##70d8aa>/coinflip create [value]"
+	set {Config::Update21::CoinFlipExpired} to "&cThis Coinflip has expired!"
+	set {Config::Update21::CoinFlipYourself} to "&cYou can't coinflip with yourself!"
+	set {Config::Update21::CoinFlipStarted} to "&aCoinFlip started with &6&l{PLAYER}&a!"
+	
+	set {Config::Update21::CoinFlipWin::*} to "&aYou win!", "&a&lYou Win!"
+	set {Config::Update21::CoinFlipLose::*} to "&cYou lost!", "&c&lYou Lost!"
+	set {Config::Update21::CoinFlipDeleted} to "&aYour Coinflip has been deleted!"
+	set {Config::Update21::CoinFlipNotCreated} to "&cYou do not have a Coinflip created!"
+	wait 1 tick
+	
+	set {Config::Update21::Coinflip::Default} to "&f"
+	set {Config::Update21::Coinflip::Bedrock} to "&8Coin Flip"
+	set {Config::Update21::Coinflip::PrevPage} to gold nugget with custom model data 7035 named "&aPrevious Page"
+	set {Config::Update21::Coinflip::NextPage} to gold nugget with custom model data 7036 named "&aNext Page"
+	set {Config::Update21::Coinflip::Create} to gold nugget with custom model data 7000 named "<##24fc2a>&lCreate <##24fc2a>Coinflip" with lore "", "&fᴛᴏ ᴄʀᴇᴀᴛᴇ ᴀ ᴄᴏɪɴғʟɪᴘ ɢᴀᴍᴇ ᴛʜᴀᴛ", "&fᴏᴛʜᴇʀ ᴘʟᴀʏᴇʀs ᴄᴀɴ ᴘʟᴀʏ, ᴄʟɪᴄᴋ", "&fᴛʜɪs ʙᴜᴛᴛᴏɴ ᴀɴᴅ ᴇɴᴛᴇʀ ᴀ ᴠᴀʟᴜᴇ!", "", "<##24fc2a>Click here to create!"
+	set {Config::Update21::Coinflip::Game} to "<##fcf932>&l{PLAYER} <##fcf932>Coinflip"
+	set {Config::Update21::Coinflip::GameLore::*} to "", "&fᴘʟᴀʏ ᴄᴏɪɴғʟɪᴘ ᴡɪᴛʜ {PLAYER}", "&fᴀɴᴅ sᴇᴇ ᴡʜᴏ's ʟᴜᴄᴋɪᴇʀ!", "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##efc422>$ &fᴠᴀʟᴜᴇ: <##efc422>{VALUE}", "", "<##24fc2a>Click here to flip!"
+	
+	set {Config::Update21::CoinflipGame::Default} to "&f"
+	set {Config::Update21::CoinflipGame::Bedrock} to "&8Coin Flip in progress..."
+	set {Config::Update21::CoinflipGame::Slot1} to emerald named "<##fcf932>ᴄᴏɪɴғʟɪᴘ ɪs ɪɴ ᴘʀᴏɢʀᴇss" with lore "", "&fɪɴ ᴀ ᴍᴏᴍᴇɴᴛ ᴡᴇ ᴡɪʟʟ ғɪɴᴅ ᴏᴜᴛ", "&fᴡʜᴏ ᴡɪʟʟ ᴡɪɴ ᴛʜᴇ ᴄᴏɪɴғʟɪᴘ!"
+	set {Config::Update21::CoinflipGame::Slot2} to diamond named "<##fcf932>ᴄᴏɪɴғʟɪᴘ ɪs ɪɴ ᴘʀᴏɢʀᴇss" with lore "", "&fɪɴ ᴀ ᴍᴏᴍᴇɴᴛ ᴡᴇ ᴡɪʟʟ ғɪɴᴅ ᴏᴜᴛ", "&fᴡʜᴏ ᴡɪʟʟ ᴡɪɴ ᴛʜᴇ ᴄᴏɪɴғʟɪᴘ!"
+	
+	set {Config::GUIS::Colors::Default} to "&f"
+	set {Config::GUIS::Colors::ExampleMess} to "This is sample message"
+	set {Config::GUIS::Colors::GoldMessage} to magenta dye named "<##ffc23d>Color %formatted gradient("&lɢᴏʟᴅ", ("fba800", "ffe608"))%" with lore "", " &cThis color can be used by ɢᴏʟᴅ rank!", "", " <##84e001>★ &fᴇxᴀᴍᴘʟᴇ ᴍᴇssᴀɢᴇ: {EXAMPLE}", "", "{BOTTOM}"
+	set {Config::GUIS::Colors::GoldNick} to purple dye named "<##ffc23d>Color %formatted gradient("&lɢᴏʟᴅ", ("fba800", "ffe608"))%" with lore "", " &cThis color can be used by ɢᴏʟᴅ rank!", "", " <##84e001>★ &fᴇxᴀᴍᴘʟᴇ ɴɪᴄᴋ: {EXAMPLE}", "", "{BOTTOM}"
+	set {Config::GUIS::Colors::BoldNick} to yellow dye named "<##ffc23d>Bold Nick" with lore "", "&3This effect combines with colors!", "", " <##84e001>★ &fᴇxᴀᴍᴘʟᴇ ɴɪᴄᴋ: &f&l{EXAMPLE}", "", "{BOTTOM}"
+	set {Config::GUIS::Colors::DiamondNick} to purple dye named "<##ffc23d>Color %formatted gradient("&lᴅɪᴀᴍᴏɴᴅ", ("54fbfb", "77ffff"))%" with lore "", " &cThis color can be used by ᴅɪᴀᴍᴏɴᴅ rank!", "", " <##84e001>★ &fᴇxᴀᴍᴘʟᴇ ɴɪᴄᴋ: {EXAMPLE}", "", "{BOTTOM}"
+	set {Config::GUIS::Colors::DiamondMessage} to magenta dye named "<##ffc23d>Color %formatted gradient("&lᴅɪᴀᴍᴏɴᴅ", ("54fbfb", "77ffff"))%" with lore "", " &cThis color can be used by ᴅɪᴀᴍᴏɴᴅ rank!", "", "<##84e001>★ &fᴇxᴀᴍᴘʟᴇ ᴍᴇssᴀɢᴇ: {EXAMPLE}", "", "{BOTTOM}"
+	set {Config::GUIS::Colors::NickColors} to map named "<##ffc23d>Nick Color" with lore "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##84e001>★ &fᴇxᴀᴍᴘʟᴇ ɴɪᴄᴋ: {EXAMPLE}", "", "{BOTTOM}"
+	set {Config::GUIS::Colors::MessageColors} to paper named "<##ffc23d>Message Color" with lore "", "&fɪɴғᴏʀᴍᴀᴛɪᴏɴs:", " <##84e001>★ &fᴇxᴀᴍᴘʟᴇ ᴍᴇssᴀɢᴇ: {EXAMPLE}", "", "{BOTTOM}"
+	set {Config::GUIS::Colors::Reset} to gold nugget with custom model data 7000 named "&cReset Colors" with lore "", "&7ʀᴇsᴇᴛ ʏᴏᴜʀ ᴍᴇssᴀɢᴇ ᴀɴᴅ ɴɪᴄᴋ", "&7ᴄᴏʟᴏʀs ᴛᴏ ᴅᴇғᴀᴜʟᴛ.", "", "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʀᴇsᴇᴛ!"
+	set {Config::GUIS::ColorPurchased} to   "&aSuccessfully purchased {COLOR}&a color!"
+	set {Config::GUIS::BoldPurchased} to   "&aSuccessfully purchased Bold Nickname!"
+	set {Config::GUIS::BetterRank} to   "&cYou need a better Rank for this Color!"
+	wait 1 tick
+	
+	set {Config::GUIS::Colors::CurrentlySelected} to "&aᴄᴜʀʀᴇɴᴛʟʏ sᴇʟᴇᴄᴛᴇᴅ!"
+	set {Config::GUIS::Colors::ClickToSelect} to "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ sᴇʟᴇᴄᴛ!"
+	set {Config::GUIS::Colors::GoldRankReq} to "&cᴀᴠᴀɪʟᴀʙʟᴇ ғʀᴏᴍ ɢᴏʟᴅ ʀᴀɴᴋ"
+	set {Config::GUIS::Colors::TurnOff} to "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴛᴜʀɴ ᴏғғ!"
+	set {Config::GUIS::Colors::TurnOn} to "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴛᴜʀɴ ᴏɴ!"
+	set {Config::GUIS::Colors::PurchaseCost} to " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>750 ᴛᴏᴋᴇɴs"
+	set {Config::GUIS::Colors::PurchaseCost2} to " <##92f900>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##92f900>500 ᴛᴏᴋᴇɴs"
+	set {Config::GUIS::Colors::ClickToBuy} to "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʙᴜʏ!"
+	wait 1 tick
+
+	set {Config::Main::IslandPanelGUIName::Default} to "&f"
+	set {Config::Main::IslandPanelGUIName::Bedrock} to "&8Island"
+	set {Config::Main::IslandPanelSlot1} to iron pickaxe named "<##f9f631>Minions" with lore "", "&7ᴄʜᴇᴄᴋ ᴡʜᴀᴛ ᴍɪɴɪᴏɴs ᴀʀᴇ ᴄᴜʀʀᴇɴᴛʟʏ", "&7ᴡᴏʀᴋɪɴɢ ᴏɴ ʏᴏᴜʀ ɪsʟᴀɴᴅ!", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴄʜᴇᴄᴋ!"
+	set {Config::Main::IslandPanelSlot2} to experience bottle named "<##f9f631>Island Level" with lore "", "&7ᴄʜᴇᴄᴋ ʏᴏᴜʀ ɢᴇɴᴇʀᴀᴛor ʟᴇᴠᴇʟ ᴀɴᴅ", "&7ɪᴛs ᴘʀᴏɢʀᴇss ᴛᴏ ᴛʜᴇ ɴᴇxᴛ ʟᴇᴠᴇʟ", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ sʜᴏᴡ!"
+	set {Config::Main::IslandPanelSlot3} to name tag named "<##f9f631>Settings" with lore "", "&7ᴄʜᴀɴɢᴇ ᴡʜᴀᴛ ᴠɪsɪᴛᴏʀs ᴄᴀɴ", "&7and ᴄᴀɴɴᴏᴛ ᴅᴏ ᴏɴ ʏᴏᴜʀ ɪsʟand", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴏᴘᴇɴ!"
+	set {Config::Main::IslandPanelSlot4} to item frame named "<##f9f631>Informations" with lore "", "&7ᴠɪᴇᴡ ɪɴғᴏʀᴍᴀᴛɪᴏɴ ᴀʙᴏᴜᴛ", "&7ʏᴏᴜʀ ᴡʜᴏʟᴇ ɪsʟand", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴅɪsᴘʟᴀʏ!"
+	set {Config::Main::IslandPanelSlot5} to oak sapling named "<##f9f631>Biome" with lore "", "&7ғɪɴᴅ ᴏᴜᴛ ᴡʜɪᴄʜ ʙɪᴏᴍᴇ ʏᴏᴜʀ", "&7ɢᴇɴᴇʀᴀᴛor ᴄʀᴇᴀᴛᴇs ʙʟᴏᴄᴋs ғʀᴏᴍ", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴄʜᴇᴄᴋ!"
+	set {Config::Main::IslandPanelSlot6} to clock named "<##f9f631>Border" with lore "", "&7ᴇɴᴀʙʟᴇ or ᴅɪsᴀʙʟᴇ ᴛʜᴇ ᴠɪsɪʙɪʟɪᴛʏ ᴏғ", "&7ᴛʜᴇ ʙᴏʀᴅᴇʀ ᴀʀᴏᴜɴᴅ ᴛʜᴇ ɪsʟand", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴛᴏɢɢʟᴇ!"
+	set {Config::Main::IslandPanelSlot7} to iron axe named "<##f9f631>Top" with lore "", "&7sᴇᴇ ᴛʜᴇ ʙᴇsᴛ ᴘᴇᴏᴘʟᴇ ᴏɴ ᴛʜᴇ", "&7sᴇʀᴠᴇʀ ʙᴀsᴇᴅ ᴏɴ ʟᴇᴠᴇʟ", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴠɪᴇᴡ!"
+	set {Config::Main::IslandPanelSlot8} to gold ingot named "<##f9f631>Bank" with lore "", "&7ᴋᴇᴇᴘ ʏᴏᴜʀ ᴍᴏɴᴇʏ ᴀɴᴅ ɪᴛᴇᴍs", "&7sᴀғᴇ ɪɴ ʏᴏᴜʀ ɪsʟᴀɴᴅ ʙᴀɴᴋ", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴏᴘᴇɴ!"
+	set {Config::Main::IslandPanelSlot9} to golden sword named "<##f9f631>Job" with lore "", "&7ᴄʜᴏᴏsᴇ ᴀ ᴊᴏʙ ᴀɴᴅ ᴇᴀʀɴ", "&7ᴍᴏɴᴇʏ ᴛʜᴇ ᴡᴀʏ ʏᴏᴜ ʟɪᴋᴇ!", "", "&eᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ sᴇʟᴇᴄᴛ!"
+	set {Config::Main::IslandPanel::Teleport} to gold nugget with custom model data 7000 named "<##1ef91e>Teleport" with lore "", "&fǫᴜɪᴄᴋʟʏ ᴍᴏᴠᴇ ᴛᴏ ᴀ sᴀꜰᴇ", "&fᴘʟᴀᴄᴇ ᴏɴ ʏᴏᴜʀ ɪsʟᴀɴᴅ", "", "<##fcf932>Click here to teleport!"
+
+	set {Config::GUIS::ToolSkin::Default} to "&f"
+	set {Config::GUIS::ToolSkin::Reset} to gold nugget with custom model data 7000 named "&cReset" with lore "&fʀᴇsᴇᴛ ʏᴏᴜʀ ɪᴛᴇᴍ sᴋɪɴ ᴛᴏ ʀᴇᴛᴜʀɴ", "&fɪᴛ ᴛᴏ ɪᴛs ᴏʀɪɢɪɴᴀʟ sᴛᴀᴛᴇ", "", "<##1ef91e>Click here to reset!"
+	set {Config::GUIS::ToolSkin::Names::*} to "Sword", "Pickaxe", "Axe", "Shovel"
+	set {Config::GUIS::ToolSkin::CategoryItem} to "<##fcf932>&l{CATEGORY} <##fcf932>Skins"
+	set {Config::GUIS::ToolSkin::CategoryItemLore::*} to "", "&fᴄʜᴀɴɢᴇ ᴄᴀᴛᴇɢᴏʀɪᴇs ᴛᴏ sᴇʟᴇᴄᴛ", "&fsᴋɪɴs ғᴏʀ ᴏᴛʜᴇʀ ᴛʏᴘᴇs ᴏғ ᴛᴏᴏʟs", "", "&fᴄᴀᴛᴇɢᴏʀʏ: <##efc422>{CATEGORY}", "", "<##1ef91e>Click here to select!"
+	set {Config::GUIS::ToolSkin::SkinsNames::*} to "Coral", "Null", "Cosmic", "Titanium", "Plasma", "Flame", "Grass", "Flower", "Pearl", "Endstone", "Opal", "Purpur", "Heart", "Ruby", "Mushroom", "Rainbow", "Glass", "Lightning"
+	set {Config::GUIS::ToolSkin::CustomParticles} to " <#efc422>○ &fᴄᴜsᴛᴏᴍ ᴘᴀʀᴛɪᴄʟᴇs"
+	set {Config::GUIS::ToolSkin::CustomSFX} to " <#efc422>○ &fᴄᴜsᴛᴏᴍ sᴏᴜɴᴅs"
+	set {Config::GUIS::ToolSkin::Apply} to "<##1ef91e>Click here to apply!"
+	set {Config::GUIS::ToolSkin::Selected} to "<##fcf932>Currently selected!"
+	set {Config::GUIS::ToolSkin::SelectedName} to "<##fcf932>&l{SKIN} <##fcf932>{ITEM} Skin"
+	set {Config::GUIS::ToolSkin::SelectedLore::*} to "", "&fᴀᴘᴘʟʏ ᴛʜɪs sᴋɪɴ ᴛᴏ ʏᴏᴜʀ ᴛᴏᴏʟ ᴛᴏ", "&fsᴛᴀɴᴅ ᴏᴜᴛ ᴀᴍᴏɴɢ ᴏᴛʜᴇʀ ᴘʟᴀʏᴇʀs!", "", "&fsᴘᴇᴄɪᴀʟ ғᴇᴀᴛᴜʀᴇs:"
+	set {Config::GUIS::ToolSkin::LockedName} to "&c&l{SKIN} &c{ITEM} Skin"
+	set {Config::GUIS::ToolSkin::LockedLore::*} to "", "&7ᴛʜɪs sᴋɪɴ ɪs ʟᴏᴄᴋᴇᴅ! ʏᴏᴜ ᴄᴀɴ ᴜɴʟᴏᴄᴋ", "&7ɪᴛ ʙʏ ᴘᴜʀᴄʜᴀsɪɴɢ ɪᴛ ᴏʀ ᴇᴀʀɴ ɪᴛ ʙʏ", "&7ʀᴇᴀᴄʜɪɴɢ ᴀ ʜɪɢʜᴇʀ ʟᴇᴠᴇʟ", "", "&fsᴘᴇᴄɪᴀʟ ғᴇᴀᴛᴜʀᴇs:"
+	set {Config::GUIS::ToolSkin::LockedLore2::*} to "", " <##f9f631>☄ &fᴄᴏsᴛ: <##f9f631>{COST} ᴛᴏᴋᴇɴs", "", "<##1ef91e>Click here to unlock!"
+	
+	set {Config::Utils4::SkinPurchased} to "&aSkin successfully purchased!"
+	set {Config::Utils4::SkinReset} to "&aSkins successfully reset!"
+	set {Config::Utils4::NoSkin} to "&cThis item has no skin!"
+	set {Config::Utils4::SkinAlready} to "&cThis skin is already selected!"
+	set {Config::Utils4::SkinCooldown} to "&cPlease wait a moment before changing skin!"
+	set {Config::Utils4::SkinSelected} to "&aSkin selected successfully!"
+	set {Config::Utils4::CantApplySkin} to "&cYou can't apply this skin to this tool!"
+	
+	set {Config::Utils2::Vote::Thanks} to "<##1ef91e>&lVotes » <##82ffc9>Thanks for Voting for our server <##49fb84>{PLAYER}<##82ffc9>!"
+	set {Config::Utils2::VoteParty::1} to " <##1ef51e>&lVote Party"
+	set {Config::Utils2::VoteParty::2} to " <##dad824>ᴠᴏᴛᴇs ɢᴏᴀʟ ᴡᴀs sᴜᴄᴄᴇssғᴜʟʟʏ ᴀᴄʜɪᴇᴠᴇᴅ!"
+	set {Config::Utils2::VoteParty::3} to " <##68c89d>ᴛʜᴀɴᴋ ʏᴏᴜ ᴀʟʟ ғᴏʀ ᴠᴏᴛɪɴɢ ғᴏʀ ᴏᴜʀ sᴇʀᴠᴇʀ!"
+	set {Config::Utils2::VoteParty::4} to " <##68c89d>ᴛʜᴇ ʀᴇᴡᴀʀᴅ ғᴏʀ ʀᴇᴀᴄʜɪɴɢ ᴛʜᴇ ɢᴏᴀʟ ʜᴀs ʙᴇᴇɴ ᴀᴡᴀʀᴅᴇᴅ!"
+	set {Config::Utils2::VoteParty::5} to " <tooltip:<##fbf832>Click here to vote!><link:{LINK}><##3ed670>ᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴠᴏᴛᴇ ғᴏʀ ᴏᴜʀ sᴇʀᴠᴇʀ!"
+	set {Config::Global::VoteReward} to "legendary|1"
+	set {Config::Global::VoteParty::*} to "oneblock|1", "legendary|3", "magical|6", "common|9"
+
+	# --------[ Update 2.1.2 ]----------
+	
+	set {Config::OneBlock::HopperMultiplier} to 25
+	set {Config::OneBlock::SpawnerMultiplier} to 5
+
+	# --------[ Update 2.1.4 ]----------
+	
+	set {Config::OneBlock::RebirthShop::Desc1::*} to "&7ɪɴᴄʀᴇᴀsᴇ ʏᴏᴜʀ ᴍɪɴɪɴɢ sᴘᴇᴇᴅ" and "&7ᴘᴇʀᴍᴀɴᴇɴᴛʟʏ ᴡɪᴛʜ ᴛʜɪs ᴜᴘɢʀᴀᴅᴇ!"
+	set {Config::OneBlock::RebirthShop::Desc2::*} to "&7ɪɴᴄʀᴇᴀsᴇ ᴛʜᴇ ᴍᴀxɪᴍᴜᴍ ɴᴜᴍʙᴇʀ ᴏғ" and "&7ᴍɪɴɪᴏɴs ᴏɴ ʏᴏᴜʀ ɪsʟᴀɴᴅ"
+	set {Config::OneBlock::RebirthShop::Desc3::*} to "&7ᴘᴜʀᴄʜᴀsᴇ ᴀ ᴍᴀɢɪᴄ ᴇɢɢ ᴛᴏ" and "&7ʀᴇᴄᴇɪᴠᴇ ᴀ ʀᴀɴᴅᴏᴍ ᴘᴇᴛ!"
+	set {Config::OneBlock::RebirthShop::Desc4::*} to "&7ᴘᴜʀᴄʜᴀsᴇ ᴛʜᴇ ᴘᴏssɪʙɪʟɪᴛʏ ᴏғ ғʟʏɪɴɢ" and "&7ғᴏʀ ᴇᴠᴇʀʏᴏɴᴇ ᴏɴ ᴛʜᴇ ɪsʟᴀɴᴅ!"
+	set {Config::OneBlock::RebirthShop::Desc5::*} to "&7ᴘᴜʀᴄʜᴀsᴇ ᴋᴇʏs ᴛᴏ ʀᴇᴄᴇɪᴠᴇ ᴀ ʀᴀɴᴅᴏᴍ" and "&7ɪᴛᴇᴍ ғʀᴏᴍ ᴛʜᴇ ᴏɴᴇʙʟᴏᴄᴋ ᴄʀᴀᴛᴇ!"
+	set {Config::OneBlock::RebirthShop::Current} to " <##82dd01>⌛ &fᴄᴜʀʀᴇɴᴛ: <##82dd01>{CURRENT}"
+	set {Config::OneBlock::RebirthShop::Upgrade} to "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴜᴘɢʀᴀᴅᴇ!"
+	set {Config::OneBlock::RebirthShop::Unlocked} to "&aUnlocked!"
+	set {Config::OneBlock::RebirthShop::Max} to "&aʀᴇᴀᴄʜᴇᴅ ᴍᴀxɪᴍᴜᴍ ᴜᴘɢʀᴀᴅᴇ!"
+	set {Config::OneBlock::RebirthShop::PurchaseCost} to " <##90f600>☄ &fᴘᴜʀᴄʜᴀsᴇ ᴄᴏsᴛ: <##90f600>{COST} ʀᴇʙɪʀᴛʜ ᴘᴏɪɴᴛs"
+	set {Config::OneBlock::RebirthShop::Buy} to "&aᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ʙᴜʏ!"
+	set {Config::OneBlock::RebirthShop::Names::*} to "Mining Speed", "Minion Slots", "Magic Egg", "Island Flight", "Oneblock Key"
+	set {Config::OneBlock::RebirthShop::MaxMess} to "&cReached maximum upgrade!"
+	set {Config::OneBlock::RebirthShop::NotEnough} to "&cYou don't have enough points!"
+	set {Config::OneBlock::RebirthShop::Success} to "&aSuccess!"
+	
+	set {Config::GUIS::Minions::Requirements2::*} to "", "&fʀᴇǫᴜɪʀᴇᴍᴇɴᴛs:", " &3•&7 Soul Sand block as the base"
+
+# --------[ Done ]--------
+
+	set {ReloadTime} to true
+
+# Command for reload
+
+command /reloadconfig:
+	permission: *
+	permission message: {Config::Main::Permission}
+	trigger:
+		loop all players:
+			close loop-player's inventory
+		set {_x} to now
+		set {ReloadPlayer} to player
+		delete {ReloadTime}
+		delete {Config::*}
+		send ""
+		send "&aClearing old Config..."
+		wait 0.5 second
+		send "&aSuccess!"
+		send ""
+		send "&aLoading new config..."
+		send ""
+		send player title "" with subtitle "&aReloading..." for 10 seconds
+		execute console command "sk reload /Config/Config.sk"
+		while {ReloadTime} is not set:
+			add 1 to {_stop}
+			if {_stop} > 200:
+				send "&cAn error has occured!"
+				send player title "" with subtitle "&cError!" for 1 seconds
+				delete {ReloadTime}
+				delete {ReloadPlayer}
+				stop loop
+			wait 1 tick
+		send ""
+		send "&aConfig reloaded in <##FCA805>%difference between {_x} and now%&a!"
+		send ""
+		send player title "" with subtitle "<##FCA805>Success!" for 1 seconds
+		delete {ReloadTime}
+		loop all players:
+			close loop-player's inventory
+		stop
